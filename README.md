@@ -42,3 +42,9 @@ Fluxogramas novos em `source/` (`Glaucoma.bpmn`, `Cornea.bpmn`, `Retina.bpmn`; T
 
 ## v4.8
 Planilha `Medicoes_Rede_Oftalmo.xlsx` (versão de 07/12) aplicada. Mudanças no 2º andar: a aba deixou de ter Ecobiometria; colunas remapeadas (Recepção Retina G–H, OCT J–K, Biometria M–N, OPA P–Q, Angiografia S–T, Retinografia V–W). Totais: OCT (Retina) 103, Retinografia (Retina) 103, Biometria 48, Recepção Retina 36, Angiografia 27, OPA 19, Consultório Retina 9. 1º andar: Córnea Consulta 100, Pentacam 102, Paquimetria 100 (3 valores descartados).
+
+## v4.9
+- Novos BPMNs de Glaucoma, Córnea e Retina e nova planilha de medições (`source/`). A única mudança de texto num fluxograma é a tarefa do médico no Glaucoma, que agora cita o TSH.
+- 1º andar: as 14 etapas chegaram a 100 ou mais medições (1625 válidas). Retina: Angiografia (50) e OPD (54) ainda abaixo da meta.
+- A seção de cronograma mostra o estado "meta atingida" quando não faltam medições.
+- Correção: trocar de processo pelo menu não derruba mais a página de medições.

@@ -64,7 +64,7 @@ export default function Home({ data }: { data: Dataset }) {
       </Section>
 
       {/* Retina (2º andar) */}
-      <Section id="retina" kicker="2º andar" title="Retina: primeiras medições" lead={`Etapas da Retina cronometradas no 2º andar. As amostras ainda são pequenas (de ${Math.min(...retina.map((s) => s.n))} a ${Math.max(...retina.map((s) => s.n))} medições por etapa): leia as médias com cautela.`}>
+      <Section id="retina" kicker="2º andar" title="Retina: tempos por etapa" lead={`Etapas da Retina cronometradas no 2º andar. As amostras vão de ${Math.min(...retina.map((s) => s.n))} a ${Math.max(...retina.map((s) => s.n))} medições por etapa: leia com cautela as etapas com menos de ${plan.target}.`}>
         <Reveal>
           <div className="figure">
             {[...retina].sort((a, b) => b.mean - a.mean).map((s) => (
@@ -81,6 +81,18 @@ export default function Home({ data }: { data: Dataset }) {
       {/* Cronograma de coleta */}
       <Section id="cronograma" kicker="Próximas coletas" title={coll.total === 0 ? `Todas as etapas já chegaram às ${coll.target} medições` : `${coll.visits} ${coll.visits === 1 ? 'visita' : 'visitas'} para fechar as ${coll.target} medições de cada etapa`}
         lead={coll.visits <= 1 ? `Falta${coll.total === 1 ? '' : 'm'} ${coll.total} ${coll.total === 1 ? 'medição' : 'medições'} para completar a meta: ${coll.visits === 1 ? 'uma única visita de coleta resolve.' : 'nenhuma visita é necessária.'}` : `Com ${coll.perVisit} medições por dia de coleta, faltam ${coll.total} medições no total: ${coll.total} ÷ ${coll.perVisit} dá ${(coll.total / coll.perVisit).toFixed(1).replace('.', ',')}, então a ${coll.visits}ª visita é a última e fica com ${coll.last} medições. Indo ${plan.perWeek} vezes por semana, são ${coll.weeks} semanas.`}>
+        {coll.total === 0 ? (
+        <Reveal>
+          <div className="plan-kpis">
+            <div><b className="num">{journey.length}</b><span>etapas do 1º andar com {coll.target} ou mais medições</span></div>
+            <div><b className="num">{Math.min(...journey.map((s) => s.n))}</b><span>menor amostra entre elas</span></div>
+            <div><b className="num">{journey.reduce((a, s) => a + s.n, 0)}</b><span>medições válidas no 1º andar</span></div>
+          </div>
+          {retina.filter((s) => s.n < coll.target).length > 0 && (
+            <p style={{ color: 'var(--color-muted)', marginTop: 28, maxWidth: 760 }}>Na Retina (2º andar), {retina.filter((s) => s.n < coll.target).sort((a, b) => a.n - b.n).map((s) => `${s.label} tem ${s.n}`).join(' e ')}. {retina.filter((s) => s.n < coll.target).length === 1 ? 'Essa é a única etapa' : 'Essas são as etapas'} que ainda {retina.filter((s) => s.n < coll.target).length === 1 ? 'está' : 'estão'} abaixo da meta.</p>
+          )}
+        </Reveal>
+        ) : (
         <Reveal>
         <div className="plan-kpis">
           <div><b className="num">{coll.visits}</b><span>{coll.visits === 1 ? 'visita necessária' : 'visitas necessárias'}</span></div>
@@ -123,6 +135,7 @@ export default function Home({ data }: { data: Dataset }) {
           </div>
         </div>
         </Reveal>
+        )}
       </Section>
 
       {/* Contexto */}

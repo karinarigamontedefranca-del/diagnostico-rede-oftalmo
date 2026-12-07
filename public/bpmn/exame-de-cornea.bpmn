@@ -18,7 +18,7 @@
 <bpmn:flowNodeRef>Id_6ed81df5-be2b-4b11-b964-9ec101d93db1</bpmn:flowNodeRef>
 <bpmn:flowNodeRef>Id_47923264-4bce-4180-b652-3395be1094af</bpmn:flowNodeRef>
 </bpmn:lane>
-<bpmn:lane id="Id_a9eb32c2-c6a6-4cec-95ce-6524b89923ba" name="Médico / técnico do exame">
+<bpmn:lane id="Id_a9eb32c2-c6a6-4cec-95ce-6524b89923ba" name="Médico">
 <bpmn:flowNodeRef>Id_8123c7d8-bbe3-48b2-b3d4-b5f30b04e0f9</bpmn:flowNodeRef>
 <bpmn:flowNodeRef>Id_27ceb70a-3709-4f4f-98b0-4c313d0f655f</bpmn:flowNodeRef>
 <bpmn:flowNodeRef>Id_e1cfd6e6-6e06-4878-a8bf-4bb6644972f7</bpmn:flowNodeRef>
@@ -179,7 +179,17 @@
 <bpmn:sequenceFlow id="Id_665358ba-fe3a-40f2-8b01-95fd6f306df4" sourceRef="Id_359d50c2-7889-43c5-99cd-3cb37bb14826" targetRef="Id_2fcd50ab-10b3-4427-8f50-8f9379b1a389" />
 <bpmn:sequenceFlow id="Id_4d91c0c1-c01d-4cb4-9919-d92639afa6b8" sourceRef="Id_2fcd50ab-10b3-4427-8f50-8f9379b1a389" targetRef="Id_c746205b-5baf-40df-b5d0-8bdb875f131b" />
 <bpmn:textAnnotation id="Id_90805167-b4b0-442a-bed8-5c55bab8addf"><bpmn:text>Biomicroscopia = fundo de olho. A lâmpada de fenda é o equipamento onde o exame é feito.</bpmn:text></bpmn:textAnnotation>
+<bpmn:textAnnotation id="Id_5f8ddceb-4ec0-4f59-a170-92feb24111a8"><bpmn:text>Microscopia 3:22 Topografia 5:45 Paquimetria 1:10 Autorrefração 1:14 Tonometria 1:03 Pentacan: 10:24</bpmn:text></bpmn:textAnnotation>
+<bpmn:textAnnotation id="Id_695f05b4-0ae5-46e1-923d-ac36ab2bc729"><bpmn:text>Recepção 4:40</bpmn:text></bpmn:textAnnotation>
+<bpmn:textAnnotation id="Id_fba100a5-ca3b-4918-b57e-53705c627d13"><bpmn:text>Consulta: 12:35</bpmn:text></bpmn:textAnnotation>
+<bpmn:textAnnotation id="Id_df982b6c-90c2-4216-9570-fb3f28f63cfe"><bpmn:text>Recepção 4:40</bpmn:text></bpmn:textAnnotation>
+<bpmn:textAnnotation id="Id_1c87226e-4a71-4ed8-bd20-55a8824e9370"><bpmn:text>Portaria: 1:05</bpmn:text></bpmn:textAnnotation>
 <bpmn:association id="Id_b8aba4f0-0810-45e5-9e5b-2030eed12687" sourceRef="Id_27ceb70a-3709-4f4f-98b0-4c313d0f655f" targetRef="Id_90805167-b4b0-442a-bed8-5c55bab8addf" />
+<bpmn:association id="Id_f8127346-c60d-45d4-8388-031654c64400" sourceRef="Id_47923264-4bce-4180-b652-3395be1094af" targetRef="Id_5f8ddceb-4ec0-4f59-a170-92feb24111a8" />
+<bpmn:association id="Id_6953cb73-9abe-43fd-8b89-845f6220dc2b" sourceRef="Id_e7e075dc-af34-4a5b-b044-4c0fe4cb65c8" targetRef="Id_695f05b4-0ae5-46e1-923d-ac36ab2bc729" />
+<bpmn:association id="Id_1b10ad6a-1b2a-45cf-8463-11379f048d5a" sourceRef="Id_1f8d30f2-f09c-4229-9354-0c1c3b420900" targetRef="Id_fba100a5-ca3b-4918-b57e-53705c627d13" />
+<bpmn:association id="Id_30a108d6-f7c0-47c8-a063-888f5dd9c0d1" sourceRef="Id_df982b6c-90c2-4216-9570-fb3f28f63cfe" targetRef="Id_5a2de679-ab99-472c-911b-98c6545e00c0" />
+<bpmn:association id="Id_21fa087c-8dd0-485f-9ea9-27a370b29d3a" sourceRef="Id_196eb9d9-cd84-4498-96cd-93d9d08bf48f" targetRef="Id_1c87226e-4a71-4ed8-bd20-55a8824e9370" />
 </bpmn:process>
 <bpmndi:BPMNDiagram id="Diagram_1"><bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collab_1">
 <bpmndi:BPMNShape id="Pool_1_di" bpmnElement="Pool_1" isHorizontal="true"><dc:Bounds x="10" y="80" width="3070" height="1020" /></bpmndi:BPMNShape>
@@ -205,7 +215,7 @@
 <bpmndi:BPMNShape id="Id_1f8d30f2-f09c-4229-9354-0c1c3b420900_di" bpmnElement="Id_1f8d30f2-f09c-4229-9354-0c1c3b420900"><dc:Bounds x="1905" y="633" width="130" height="84" /></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_90eb5a4c-2d4d-40a1-840a-48dd6ce7d77d_di" bpmnElement="Id_90eb5a4c-2d4d-40a1-840a-48dd6ce7d77d" isMarkerVisible="true"><dc:Bounds x="2085" y="650" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="2048" y="699" width="123" height="36" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_fe7ba47a-9e23-4cb1-aa23-f32d9dbeaebc_di" bpmnElement="Id_fe7ba47a-9e23-4cb1-aa23-f32d9dbeaebc"><dc:Bounds x="2212" y="657" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="2185" y="697" width="90" height="36" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
-<bpmndi:BPMNShape id="Id_5a2de679-ab99-472c-911b-98c6545e00c0_di" bpmnElement="Id_5a2de679-ab99-472c-911b-98c6545e00c0"><dc:Bounds x="2170" y="298" width="140" height="74" /></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_5a2de679-ab99-472c-911b-98c6545e00c0_di" bpmnElement="Id_5a2de679-ab99-472c-911b-98c6545e00c0"><dc:Bounds x="2170" y="299" width="140" height="71" /></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_a95e51b8-dd53-4ad4-bdb2-824136c281ed_di" bpmnElement="Id_a95e51b8-dd53-4ad4-bdb2-824136c281ed"><dc:Bounds x="2402" y="317" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="2375" y="357" width="90" height="36" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_70a2c40e-4d11-4b0b-8e60-a155be44dfbf_di" bpmnElement="Id_70a2c40e-4d11-4b0b-8e60-a155be44dfbf"><dc:Bounds x="2170" y="947" width="140" height="86" /></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_f7a08030-d58d-48a9-b75b-7bf223b40199_di" bpmnElement="Id_f7a08030-d58d-48a9-b75b-7bf223b40199"><dc:Bounds x="2355" y="953" width="110" height="74" /></bpmndi:BPMNShape>
@@ -216,6 +226,11 @@
 <bpmndi:BPMNShape id="Id_2fcd50ab-10b3-4427-8f50-8f9379b1a389_di" bpmnElement="Id_2fcd50ab-10b3-4427-8f50-8f9379b1a389"><dc:Bounds x="2685" y="808" width="130" height="74" /></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_c746205b-5baf-40df-b5d0-8bdb875f131b_di" bpmnElement="Id_c746205b-5baf-40df-b5d0-8bdb875f131b"><dc:Bounds x="2912" y="827" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="2885" y="867" width="90" height="36" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 <bpmndi:BPMNShape id="Id_90805167-b4b0-442a-bed8-5c55bab8addf_di" bpmnElement="Id_90805167-b4b0-442a-bed8-5c55bab8addf"><dc:Bounds x="1280" y="528" width="190" height="60" /></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_5f8ddceb-4ec0-4f59-a170-92feb24111a8_di" bpmnElement="Id_5f8ddceb-4ec0-4f59-a170-92feb24111a8"><dc:Bounds x="840" y="306" width="180" height="97" /><bpmndi:BPMNLabel><dc:Bounds x="840" y="306" width="180" height="97" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_695f05b4-0ae5-46e1-923d-ac36ab2bc729_di" bpmnElement="Id_695f05b4-0ae5-46e1-923d-ac36ab2bc729"><dc:Bounds x="580" y="208" width="100" height="60" /><bpmndi:BPMNLabel><dc:Bounds x="580" y="208" width="100" height="60" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_fba100a5-ca3b-4918-b57e-53705c627d13_di" bpmnElement="Id_fba100a5-ca3b-4918-b57e-53705c627d13"><dc:Bounds x="1920" y="542" width="100" height="60" /><bpmndi:BPMNLabel><dc:Bounds x="1920" y="542" width="100" height="60" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_df982b6c-90c2-4216-9570-fb3f28f63cfe_di" bpmnElement="Id_df982b6c-90c2-4216-9570-fb3f28f63cfe"><dc:Bounds x="2190" y="208" width="100" height="60" /><bpmndi:BPMNLabel><dc:Bounds x="2190" y="208" width="100" height="60" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="Id_1c87226e-4a71-4ed8-bd20-55a8824e9370_di" bpmnElement="Id_1c87226e-4a71-4ed8-bd20-55a8824e9370"><dc:Bounds x="580" y="98" width="100" height="60" /><bpmndi:BPMNLabel><dc:Bounds x="580" y="98" width="100" height="60" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 <bpmndi:BPMNEdge id="Id_f9c68fbf-94a1-4ad5-b0aa-7843d40f4d78_di" bpmnElement="Id_f9c68fbf-94a1-4ad5-b0aa-7843d40f4d78">
 <di:waypoint x="198" y="165" />
 <di:waypoint x="255" y="165" />
@@ -330,5 +345,27 @@
 <bpmndi:BPMNEdge id="Id_b8aba4f0-0810-45e5-9e5b-2030eed12687_di" bpmnElement="Id_b8aba4f0-0810-45e5-9e5b-2030eed12687">
 <di:waypoint x="1375" y="638" />
 <di:waypoint x="1375" y="588" />
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="Id_f8127346-c60d-45d4-8388-031654c64400_di" bpmnElement="Id_f8127346-c60d-45d4-8388-031654c64400">
+<di:waypoint x="930" y="453" />
+<di:waypoint x="930" y="403" />
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="Id_6953cb73-9abe-43fd-8b89-845f6220dc2b_di" bpmnElement="Id_6953cb73-9abe-43fd-8b89-845f6220dc2b">
+<di:waypoint x="630" y="298" />
+<di:waypoint x="630" y="268" />
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="Id_1b10ad6a-1b2a-45cf-8463-11379f048d5a_di" bpmnElement="Id_1b10ad6a-1b2a-45cf-8463-11379f048d5a">
+<di:waypoint x="1970" y="633" />
+<di:waypoint x="1970" y="602" />
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="Id_30a108d6-f7c0-47c8-a063-888f5dd9c0d1_di" bpmnElement="Id_30a108d6-f7c0-47c8-a063-888f5dd9c0d1">
+<di:waypoint x="2240" y="268" />
+<di:waypoint x="2240" y="299" />
+</bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="Id_21fa087c-8dd0-485f-9ea9-27a370b29d3a_di" bpmnElement="Id_21fa087c-8dd0-485f-9ea9-27a370b29d3a">
+<di:waypoint x="540" y="165" />
+<di:waypoint x="560" y="165" />
+<di:waypoint x="560" y="128" />
+<di:waypoint x="580" y="128" />
 </bpmndi:BPMNEdge>
 </bpmndi:BPMNPlane></bpmndi:BPMNDiagram></bpmn:definitions>

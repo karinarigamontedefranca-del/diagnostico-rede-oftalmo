@@ -305,7 +305,7 @@
     },
     {
      "id": "Id_dcb9ccc7-f3b8-4b01-b402-20563ec8752c",
-     "name": "Médico realiza exames no consultório: gonioscopia, biomicroscopia e tonometria",
+     "name": "Médico realiza exames no consultório: gonioscopia, biomicroscopia, TSH e tonometria",
      "kind": "task",
      "lane": "Id_1c732e4a-9f54-4fa9-8d5f-bb048ad78a43",
      "doc": "",
@@ -681,7 +681,19 @@
    "notes": [
     {
      "id": "Id_e3cc957a-d080-41e5-bee6-4a2b00dd9aa7",
-     "text": "Campo visual Tonometria Gonioscopia Retinografia Paquimetria OCT TSH Microscopia Autorrefração"
+     "text": "Campo visual 11:03 Tonometria 1:03 Retinografia 3:22 Paquimetria 1:10 OCT 5:39 Microscopia: 3:22"
+    },
+    {
+     "id": "Id_bf0316f9-1cbf-4bd8-8980-39ee3a62aff1",
+     "text": "Portaria: 1:05"
+    },
+    {
+     "id": "Id_02b9d56b-b587-4325-aba3-9faebbdfb12f",
+     "text": "Recepção: 3:40"
+    },
+    {
+     "id": "Id_b2741dcf-aa4f-4e79-8cab-55fa44aae30a",
+     "text": "Consulta: 9:52"
     }
    ],
    "counts": {
@@ -715,7 +727,7 @@
     },
     {
      "id": "Id_a9eb32c2-c6a6-4cec-95ce-6524b89923ba",
-     "name": "Médico / técnico do exame"
+     "name": "Médico"
     },
     {
      "id": "Id_1d7b6b85-734f-49e9-9a22-3540487f5bbf",
@@ -943,7 +955,7 @@
      "doc": "",
      "gw": null,
      "x": 2170,
-     "y": 298,
+     "y": 299,
      "via": "Retorno ou exame",
      "seq": 15,
      "origin": "diagrama"
@@ -1228,6 +1240,26 @@
     {
      "id": "Id_90805167-b4b0-442a-bed8-5c55bab8addf",
      "text": "Biomicroscopia = fundo de olho. A lâmpada de fenda é o equipamento onde o exame é feito."
+    },
+    {
+     "id": "Id_5f8ddceb-4ec0-4f59-a170-92feb24111a8",
+     "text": "Microscopia 3:22 Topografia 5:45 Paquimetria 1:10 Autorrefração 1:14 Tonometria 1:03 Pentacan: 10:24"
+    },
+    {
+     "id": "Id_695f05b4-0ae5-46e1-923d-ac36ab2bc729",
+     "text": "Recepção 4:40"
+    },
+    {
+     "id": "Id_fba100a5-ca3b-4918-b57e-53705c627d13",
+     "text": "Consulta: 12:35"
+    },
+    {
+     "id": "Id_df982b6c-90c2-4216-9570-fb3f28f63cfe",
+     "text": "Recepção 4:40"
+    },
+    {
+     "id": "Id_1c87226e-4a71-4ed8-bd20-55a8824e9370",
+     "text": "Portaria: 1:05"
     }
    ],
    "counts": {

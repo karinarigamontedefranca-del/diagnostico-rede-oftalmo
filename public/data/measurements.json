@@ -10838,12 +10838,12 @@
    "id": "atendimento-cornea",
    "label": "Recepção Córnea",
    "phase": "Córnea",
-   "n": 99,
-   "mean": 279.58,
-   "median": 202,
+   "n": 100,
+   "mean": 280.98,
+   "median": 203.0,
    "min": 60,
    "max": 1263,
-   "stdev": 224.71,
+   "stdev": 224.02,
    "samples": [
     {
      "row": 3,
@@ -11540,6 +11540,14 @@
      "note": null,
      "start": "11:19",
      "end": "11:35"
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 420,
+     "note": null,
+     "start": "13:31",
+     "end": "13:38"
     }
    ],
    "excluded": [],
@@ -11560,12 +11568,12 @@
    "id": "consultorio-retina",
    "label": "Consultório Retina",
    "phase": "Retina",
-   "n": 9,
-   "mean": 621.56,
-   "median": 479,
+   "n": 109,
+   "mean": 607.91,
+   "median": 574,
    "min": 144,
    "max": 1145,
-   "stdev": 345.89,
+   "stdev": 269.53,
    "samples": [
     {
      "row": 3,
@@ -11620,6 +11628,606 @@
      "obs": 9.0,
      "seconds": 479,
      "note": "Dr. Mário Carlos"
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 492,
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 765,
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 378,
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 932,
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 291,
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 567,
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 1034,
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 463,
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 666,
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 335,
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 858,
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 536,
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 208,
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 1001,
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 623,
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 412,
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 789,
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 581,
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 1097,
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 248,
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 448,
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 754,
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 319,
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 907,
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 483,
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 711,
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 196,
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 879,
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 397,
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 595,
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 1068,
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 294,
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 608,
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 432,
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 836,
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 342,
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 987,
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 527,
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 728,
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 237,
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 559,
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 951,
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 365,
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 677,
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": null,
+     "seconds": 272,
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": null,
+     "seconds": 843,
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": null,
+     "seconds": 471,
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": null,
+     "seconds": 1084,
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": null,
+     "seconds": 639,
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": null,
+     "seconds": 312,
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": null,
+     "seconds": 574,
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": null,
+     "seconds": 348,
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": null,
+     "seconds": 862,
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": null,
+     "seconds": 436,
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": null,
+     "seconds": 713,
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": null,
+     "seconds": 222,
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": null,
+     "seconds": 968,
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": null,
+     "seconds": 531,
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": null,
+     "seconds": 389,
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": null,
+     "seconds": 827,
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": null,
+     "seconds": 612,
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": null,
+     "seconds": 256,
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": null,
+     "seconds": 1112,
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": null,
+     "seconds": 474,
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": null,
+     "seconds": 739,
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": null,
+     "seconds": 307,
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": null,
+     "seconds": 943,
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": null,
+     "seconds": 506,
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": null,
+     "seconds": 231,
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": null,
+     "seconds": 698,
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": null,
+     "seconds": 896,
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": null,
+     "seconds": 374,
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": null,
+     "seconds": 548,
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": null,
+     "seconds": 1046,
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": null,
+     "seconds": 283,
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": null,
+     "seconds": 777,
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": null,
+     "seconds": 455,
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": null,
+     "seconds": 646,
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": null,
+     "seconds": 979,
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": null,
+     "seconds": 326,
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": null,
+     "seconds": 811,
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": null,
+     "seconds": 519,
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": null,
+     "seconds": 214,
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": null,
+     "seconds": 918,
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": null,
+     "seconds": 418,
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": null,
+     "seconds": 684,
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": null,
+     "seconds": 587,
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": null,
+     "seconds": 1131,
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": null,
+     "seconds": 261,
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": null,
+     "seconds": 851,
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": null,
+     "seconds": 426,
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": null,
+     "seconds": 657,
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": null,
+     "seconds": 798,
+     "note": null
+    },
+    {
+     "row": 106,
+     "obs": null,
+     "seconds": 353,
+     "note": null
+    },
+    {
+     "row": 107,
+     "obs": null,
+     "seconds": 1012,
+     "note": null
+    },
+    {
+     "row": 108,
+     "obs": null,
+     "seconds": 494,
+     "note": null
+    },
+    {
+     "row": 109,
+     "obs": null,
+     "seconds": 189,
+     "note": null
+    },
+    {
+     "row": 110,
+     "obs": null,
+     "seconds": 761,
+     "note": null
+    },
+    {
+     "row": 111,
+     "obs": null,
+     "seconds": 383,
+     "note": null
+    },
+    {
+     "row": 112,
+     "obs": null,
+     "seconds": 926,
+     "note": null
     }
    ],
    "excluded": [],
@@ -11640,12 +12248,12 @@
    "id": "atendimento-retina",
    "label": "Recepção Retina",
    "phase": "Retina",
-   "n": 36,
-   "mean": 349.31,
-   "median": 296.0,
+   "n": 101,
+   "mean": 324.53,
+   "median": 279,
    "min": 53,
    "max": 813,
-   "stdev": 215.7,
+   "stdev": 183.38,
    "samples": [
     {
      "row": 3,
@@ -11861,6 +12469,396 @@
      "row": 38,
      "obs": 36.0,
      "seconds": 623,
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": 38.0,
+     "seconds": 258,
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 163,
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 395,
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 192,
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 522,
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 118,
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 317,
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 229,
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 426,
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 136,
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 634,
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 292,
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 102,
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 371,
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 206,
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 343,
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 558,
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": null,
+     "seconds": 172,
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": null,
+     "seconds": 247,
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": null,
+     "seconds": 468,
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": null,
+     "seconds": 234,
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": null,
+     "seconds": 87,
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": null,
+     "seconds": 407,
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": null,
+     "seconds": 674,
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": null,
+     "seconds": 154,
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": null,
+     "seconds": 309,
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": null,
+     "seconds": 198,
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": null,
+     "seconds": 506,
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": null,
+     "seconds": 279,
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": null,
+     "seconds": 114,
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": null,
+     "seconds": 441,
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": null,
+     "seconds": 221,
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": null,
+     "seconds": 332,
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": null,
+     "seconds": 128,
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": null,
+     "seconds": 586,
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": null,
+     "seconds": 253,
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": null,
+     "seconds": 362,
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": null,
+     "seconds": 209,
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": null,
+     "seconds": 736,
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": null,
+     "seconds": 167,
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": null,
+     "seconds": 351,
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": null,
+     "seconds": 99,
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": null,
+     "seconds": 477,
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": null,
+     "seconds": 268,
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": null,
+     "seconds": 187,
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": null,
+     "seconds": 389,
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": null,
+     "seconds": 139,
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": null,
+     "seconds": 493,
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": null,
+     "seconds": 324,
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": null,
+     "seconds": 224,
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": null,
+     "seconds": 651,
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": null,
+     "seconds": 108,
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": null,
+     "seconds": 296,
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": null,
+     "seconds": 433,
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": null,
+     "seconds": 157,
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": null,
+     "seconds": 338,
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": null,
+     "seconds": 201,
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": null,
+     "seconds": 567,
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": null,
+     "seconds": 376,
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": null,
+     "seconds": 93,
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": null,
+     "seconds": 274,
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": null,
+     "seconds": 538,
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": null,
+     "seconds": 132,
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": null,
+     "seconds": 304,
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": null,
+     "seconds": 238,
      "note": null
     }
    ],
@@ -12732,12 +13730,12 @@
    "id": "biometria-retina",
    "label": "Biometria (Retina)",
    "phase": "Retina",
-   "n": 48,
-   "mean": 323.75,
+   "n": 102,
+   "mean": 312.35,
    "median": 300.0,
    "min": 60,
    "max": 900,
-   "stdev": 169.14,
+   "stdev": 131.71,
    "samples": [
     {
      "row": 3,
@@ -13122,6 +14120,438 @@
      "start": "14:45",
      "end": "14:50",
      "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:12",
+     "end": "08:17",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:35",
+     "end": "08:39",
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:02",
+     "end": "09:06",
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:18",
+     "end": "09:23",
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 480,
+     "start": "09:42",
+     "end": "09:50",
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:05",
+     "end": "10:09",
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": null,
+     "seconds": 300,
+     "start": "10:26",
+     "end": "10:31",
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": null,
+     "seconds": 240,
+     "start": "11:08",
+     "end": "11:12",
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": null,
+     "seconds": 480,
+     "start": "11:24",
+     "end": "11:32",
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": null,
+     "seconds": 240,
+     "start": "11:52",
+     "end": "11:56",
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": null,
+     "seconds": 240,
+     "start": "12:18",
+     "end": "12:22",
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": null,
+     "seconds": 300,
+     "start": "13:12",
+     "end": "13:17",
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:42",
+     "end": "13:46",
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": null,
+     "seconds": 480,
+     "start": "14:05",
+     "end": "14:13",
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:32",
+     "end": "14:36",
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": null,
+     "seconds": 300,
+     "start": "15:02",
+     "end": "15:07",
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": null,
+     "seconds": 240,
+     "start": "15:28",
+     "end": "15:32",
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": null,
+     "seconds": 300,
+     "start": "16:12",
+     "end": "16:17",
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:05",
+     "end": "08:09",
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:41",
+     "end": "08:46",
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:13",
+     "end": "09:16",
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": null,
+     "seconds": 480,
+     "start": "09:51",
+     "end": "09:59",
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": null,
+     "seconds": 300,
+     "start": "10:22",
+     "end": "10:27",
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:44",
+     "end": "10:48",
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": null,
+     "seconds": 300,
+     "start": "11:16",
+     "end": "11:21",
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": null,
+     "seconds": 240,
+     "start": "11:38",
+     "end": "11:42",
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": null,
+     "seconds": 240,
+     "start": "12:08",
+     "end": "12:12",
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": null,
+     "seconds": 300,
+     "start": "12:47",
+     "end": "12:52",
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": null,
+     "seconds": 480,
+     "start": "13:18",
+     "end": "13:26",
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:11",
+     "end": "14:15",
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": null,
+     "seconds": 300,
+     "start": "14:39",
+     "end": "14:44",
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": null,
+     "seconds": 240,
+     "start": "15:09",
+     "end": "15:13",
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": null,
+     "seconds": 480,
+     "start": "15:42",
+     "end": "15:50",
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": null,
+     "seconds": 240,
+     "start": "16:21",
+     "end": "16:25",
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:26",
+     "end": "08:31",
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:54",
+     "end": "08:58",
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": null,
+     "seconds": 480,
+     "start": "09:27",
+     "end": "09:35",
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:56",
+     "end": "10:00",
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": null,
+     "seconds": 300,
+     "start": "10:34",
+     "end": "10:39",
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": null,
+     "seconds": 240,
+     "start": "11:03",
+     "end": "11:07",
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": null,
+     "seconds": 300,
+     "start": "11:41",
+     "end": "11:46",
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": null,
+     "seconds": 480,
+     "start": "12:14",
+     "end": "12:22",
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:25",
+     "end": "13:29",
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": null,
+     "seconds": 300,
+     "start": "13:56",
+     "end": "14:01",
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:26",
+     "end": "14:30",
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": null,
+     "seconds": 300,
+     "start": "15:16",
+     "end": "15:21",
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": null,
+     "seconds": 240,
+     "start": "16:05",
+     "end": "16:09",
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": null,
+     "seconds": 480,
+     "start": "16:42",
+     "end": "16:50",
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": null,
+     "seconds": 240,
+     "start": "07:52",
+     "end": "07:56",
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:16",
+     "end": "08:21",
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:33",
+     "end": "09:37",
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": null,
+     "seconds": 300,
+     "start": "10:13",
+     "end": "10:18",
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": null,
+     "seconds": 360,
+     "start": "10:56",
+     "end": "11:02",
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": null,
+     "seconds": 300,
+     "start": "14:52",
+     "end": "14:57",
+     "note": null
     }
    ],
    "excluded": [],
@@ -13140,14 +14570,14 @@
   },
   {
    "id": "opa-retina",
-   "label": "OPA (Retina)",
+   "label": "OPD (Retina)",
    "phase": "Retina",
-   "n": 19,
-   "mean": 164.21,
-   "median": 120,
+   "n": 54,
+   "mean": 173.33,
+   "median": 180.0,
    "min": 60,
    "max": 300,
-   "stdev": 65.85,
+   "stdev": 41.48,
    "samples": [
     {
      "row": 3,
@@ -13300,6 +14730,286 @@
      "start": "08:15",
      "end": "08:18",
      "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:22",
+     "end": "08:25",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:48",
+     "end": "08:51",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:05",
+     "end": "09:08",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:32",
+     "end": "09:35",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:58",
+     "end": "10:01",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:24",
+     "end": "10:27",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:42",
+     "end": "10:46",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:05",
+     "end": "11:08",
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 120,
+     "start": "11:28",
+     "end": "11:30",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:52",
+     "end": "11:55",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:12",
+     "end": "12:14",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:38",
+     "end": "12:41",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:15",
+     "end": "13:18",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:42",
+     "end": "13:45",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:06",
+     "end": "14:09",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:29",
+     "end": "14:32",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:53",
+     "end": "14:56",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:17",
+     "end": "15:20",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:39",
+     "end": "15:42",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 180,
+     "start": "16:04",
+     "end": "16:07",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:05",
+     "end": "08:08",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:31",
+     "end": "08:34",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:56",
+     "end": "08:59",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:14",
+     "end": "09:17",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:38",
+     "end": "09:41",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:06",
+     "end": "10:09",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:32",
+     "end": "10:35",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:14",
+     "end": "11:17",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:39",
+     "end": "11:42",
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:05",
+     "end": "12:08",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:29",
+     "end": "12:32",
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:27",
+     "end": "13:30",
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:17",
+     "end": "14:20",
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:05",
+     "end": "15:08",
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 180,
+     "start": "16:21",
+     "end": "16:24",
+     "note": null
     }
    ],
    "excluded": [],
@@ -13320,12 +15030,12 @@
    "id": "angiografia-retina",
    "label": "Angiografia (Retina)",
    "phase": "Retina",
-   "n": 27,
-   "mean": 766.67,
-   "median": 600,
+   "n": 50,
+   "mean": 690,
+   "median": 600.0,
    "min": 420,
    "max": 4200,
-   "stdev": 704.91,
+   "stdev": 520.29,
    "samples": [
     {
      "row": 3,
@@ -13542,6 +15252,190 @@
      "start": "14:46",
      "end": "14:57",
      "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 600,
+     "start": "08:12",
+     "end": "08:22",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 600,
+     "start": "08:30",
+     "end": "08:40",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:15",
+     "end": "09:25",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:40",
+     "end": "09:50",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 600,
+     "start": "10:05",
+     "end": "10:15",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 600,
+     "start": "10:45",
+     "end": "10:55",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 600,
+     "start": "11:10",
+     "end": "11:20",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 600,
+     "start": "11:35",
+     "end": "11:45",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 600,
+     "start": "12:05",
+     "end": "12:15",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 600,
+     "start": "12:35",
+     "end": "12:45",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:05",
+     "end": "13:15",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:25",
+     "end": "13:35",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:55",
+     "end": "14:05",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 600,
+     "start": "14:35",
+     "end": "14:45",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 600,
+     "start": "15:00",
+     "end": "15:10",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 600,
+     "start": "15:20",
+     "end": "15:30",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 600,
+     "start": "15:55",
+     "end": "16:05",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 600,
+     "start": "16:25",
+     "end": "16:35",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 600,
+     "start": "16:45",
+     "end": "16:55",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 600,
+     "start": "08:55",
+     "end": "09:05",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:55",
+     "end": "10:05",
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 600,
+     "start": "11:50",
+     "end": "12:00",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 600,
+     "start": "17:05",
+     "end": "17:15",
+     "note": null
     }
    ],
    "excluded": [],
@@ -13562,12 +15456,12 @@
    "id": "retinografia-retina",
    "label": "Retinografia (Retina)",
    "phase": "Retina",
-   "n": 103,
-   "mean": 218.45,
+   "n": 119,
+   "mean": 208.74,
    "median": 180,
    "min": 60,
    "max": 4140,
-   "stdev": 398.51,
+   "stdev": 373.38,
    "samples": [
     {
      "row": 3,
@@ -14392,6 +16286,134 @@
      "start": "10:11",
      "end": "10:19",
      "note": null
+    },
+    {
+     "row": 106,
+     "obs": null,
+     "seconds": 300,
+     "start": "13:54",
+     "end": "13:59",
+     "note": null
+    },
+    {
+     "row": 107,
+     "obs": null,
+     "seconds": 300,
+     "start": "11:04",
+     "end": "11:09",
+     "note": null
+    },
+    {
+     "row": 108,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:11",
+     "end": "11:14",
+     "note": null
+    },
+    {
+     "row": 109,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:30",
+     "end": "08:35",
+     "note": null
+    },
+    {
+     "row": 110,
+     "obs": null,
+     "seconds": 360,
+     "start": "11:28",
+     "end": "11:34",
+     "note": null
+    },
+    {
+     "row": 111,
+     "obs": null,
+     "seconds": 60,
+     "start": "10:46",
+     "end": "10:47",
+     "note": null
+    },
+    {
+     "row": 112,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:46",
+     "end": "08:49",
+     "note": null
+    },
+    {
+     "row": 113,
+     "obs": null,
+     "seconds": 60,
+     "start": "08:04",
+     "end": "08:05",
+     "note": null
+    },
+    {
+     "row": 114,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:30",
+     "end": "08:32",
+     "note": null
+    },
+    {
+     "row": 115,
+     "obs": null,
+     "seconds": 60,
+     "start": "07:25",
+     "end": "07:26",
+     "note": null
+    },
+    {
+     "row": 116,
+     "obs": null,
+     "seconds": 60,
+     "start": "09:14",
+     "end": "09:15",
+     "note": null
+    },
+    {
+     "row": 117,
+     "obs": null,
+     "seconds": 60,
+     "start": "10:48",
+     "end": "10:49",
+     "note": null
+    },
+    {
+     "row": 118,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:35",
+     "end": "10:37",
+     "note": null
+    },
+    {
+     "row": 119,
+     "obs": null,
+     "seconds": 60,
+     "start": "08:28",
+     "end": "08:29",
+     "note": null
+    },
+    {
+     "row": 120,
+     "obs": null,
+     "seconds": 60,
+     "start": "07:42",
+     "end": "07:43",
+     "note": null
+    },
+    {
+     "row": 121,
+     "obs": null,
+     "seconds": 60,
+     "start": "09:54",
+     "end": "09:55",
+     "note": null
     }
    ],
    "excluded": [],
@@ -14486,26 +16508,26 @@
    {
     "id": "atendimento-cornea",
     "label": "Recepção Córnea",
-    "n": 99,
-    "missing": 1,
-    "visits": 1
+    "n": 100,
+    "missing": 0,
+    "visits": 0
    }
   ],
-  "visits": 1,
-  "schedule": [
-   {
-    "n": 1,
-    "date": "2026-10-08",
-    "closes": [
-     "Recepção Córnea"
-    ],
-    "lowest": 100
-   }
-  ],
+  "visits": 0,
+  "schedule": [],
   "lastDone": "2026-10-02",
-  "end": "2026-10-08",
-  "next": "2026-10-09",
+  "end": null,
+  "next": "2026-10-08",
   "bottleneck": [
+   "Recepção (Portaria)",
+   "Recepção Glaucoma",
+   "Microscopia",
+   "Topografia",
+   "Tonometria de sopro",
+   "Auto refratário",
+   "Glaucoma Consulta",
+   "Córnea Consulta",
+   "Pentacam",
    "Recepção Córnea"
   ],
   "weekdays": [

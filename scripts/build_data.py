@@ -385,7 +385,7 @@ direct(W2, 'consultorio-retina', 'Consultório Retina', 'Retina', 'D', 'E', 'F')
 direct(W2, 'atendimento-retina', 'Recepção Retina', 'Retina', 'G', 'H', None)
 start_end(W2, 'oct-retina', 'OCT (Retina)', 'Retina', 'J', 'K', 'K', obs_col=None)
 start_end(W2, 'biometria-retina', 'Biometria (Retina)', 'Retina', 'M', 'N', 'N', obs_col=None)
-start_end(W2, 'opa-retina', 'OPA (Retina)', 'Retina', 'P', 'Q', 'Q', obs_col=None)
+start_end(W2, 'opa-retina', 'OPD (Retina)', 'Retina', 'P', 'Q', 'Q', obs_col=None)
 start_end(W2, 'angiografia-retina', 'Angiografia (Retina)', 'Retina', 'S', 'T', 'T', obs_col=None)
 start_end(W2, 'retinografia-retina', 'Retinografia (Retina)', 'Retina', 'V', 'W', 'W', obs_col=None)
 RETINA = {'consultorio-retina', 'atendimento-retina', 'oct-retina', 'biometria-retina', 'opa-retina', 'angiografia-retina', 'retinografia-retina'}
@@ -475,7 +475,7 @@ PLAN_EXCLUDED = ['oct', 'campo-visual', 'retinografia', 'paquimetria']
 plan_steps = [st for st in steps if st['id'] not in PLAN_EXCLUDED and st['group'] == 'principal' and st['kind'] != 'intervalo do posto']
 rows_ = [dict(id=st['id'], label=st['label'], n=st['n'], missing=max(0, PLAN_TARGET - st['n']),
               visits=math.ceil(max(0, PLAN_TARGET - st['n']) / PLAN_PER_VISIT)) for st in plan_steps]
-n_visits = max(r['visits'] for r in rows_)
+n_visits = max([r['visits'] for r in rows_] + [0])
 weekdays = sorted({d.weekday() for d in ag_dates})                  # dias da semana das visitas já feitas (qui/sex)
 d = ag_dates[-1] + datetime.timedelta(days=1); visits_dates = []
 while len(visits_dates) < n_visits:
@@ -492,7 +492,7 @@ while nxt.weekday() not in weekdays: nxt += datetime.timedelta(days=1)
 start = datetime.date.today() + datetime.timedelta(days=1)
 while start.weekday() not in weekdays: start += datetime.timedelta(days=1)
 plan = dict(target=PLAN_TARGET, perVisit=PLAN_PER_VISIT, perWeek=PLAN_PER_WEEK, excluded=[st['label'] for st in steps if st['id'] in PLAN_EXCLUDED],
-            steps=rows_, visits=n_visits, schedule=visits_, lastDone=ag_dates[-1].isoformat(), end=visits_dates[-1].isoformat(), next=nxt.isoformat(),
+            steps=rows_, visits=n_visits, schedule=visits_, lastDone=ag_dates[-1].isoformat(), end=visits_dates[-1].isoformat() if visits_dates else None, next=nxt.isoformat(),
             bottleneck=[r['label'] for r in rows_ if r['visits'] == n_visits],
             weekdays=weekdays, start=start.isoformat())
 print('plano:', n_visits, 'visitas →', plan['end'], [r['label'] + ' ' + str(r['visits']) for r in rows_])

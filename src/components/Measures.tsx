@@ -11,7 +11,7 @@ function Stat({ l, v }: { l: string; v: string }) {
 export default function Measures({ steps, initial }: { steps: Step[]; initial?: string }) {
   const [sel, setSel] = useState<string>(initial && steps.some((s) => s.id === initial) ? initial : steps[0].id)
   useEffect(() => { if (initial && steps.some((s) => s.id === initial)) setSel(initial) }, [initial, steps])
-  const step = steps.find((s) => s.id === sel)!
+  const step = steps.find((s) => s.id === sel) ?? steps[0]
   const d = useMemo(() => describe(step), [step])
   const isOut = (sec: number) => sec > d.fence
 

@@ -79,12 +79,12 @@ export default function Home({ data }: { data: Dataset }) {
       </Section>
 
       {/* Cronograma de coleta */}
-      <Section id="cronograma" kicker="Próximas coletas" title={`${coll.visits} visitas para fechar as ${coll.target} medições de cada etapa`}
-        lead={`Com ${coll.perVisit} medições por dia de coleta, faltam ${coll.total} medições no total: ${coll.total} ÷ ${coll.perVisit} dá ${(coll.total / coll.perVisit).toFixed(1).replace('.', ',')}, então a ${coll.visits}ª visita é a última e fica com ${coll.last} medições. Indo ${plan.perWeek} vezes por semana, são ${coll.weeks} semanas.`}>
+      <Section id="cronograma" kicker="Próximas coletas" title={coll.total === 0 ? `Todas as etapas já chegaram às ${coll.target} medições` : `${coll.visits} ${coll.visits === 1 ? 'visita' : 'visitas'} para fechar as ${coll.target} medições de cada etapa`}
+        lead={coll.visits <= 1 ? `Falta${coll.total === 1 ? '' : 'm'} ${coll.total} ${coll.total === 1 ? 'medição' : 'medições'} para completar a meta: ${coll.visits === 1 ? 'uma única visita de coleta resolve.' : 'nenhuma visita é necessária.'}` : `Com ${coll.perVisit} medições por dia de coleta, faltam ${coll.total} medições no total: ${coll.total} ÷ ${coll.perVisit} dá ${(coll.total / coll.perVisit).toFixed(1).replace('.', ',')}, então a ${coll.visits}ª visita é a última e fica com ${coll.last} medições. Indo ${plan.perWeek} vezes por semana, são ${coll.weeks} semanas.`}>
         <Reveal>
         <div className="plan-kpis">
-          <div><b className="num">{coll.visits}</b><span>visitas necessárias</span></div>
-          <div><b className="num">{coll.total}</b><span>medições que faltam ({coll.perVisit} por visita)</span></div>
+          <div><b className="num">{coll.visits}</b><span>{coll.visits === 1 ? 'visita necessária' : 'visitas necessárias'}</span></div>
+          <div><b className="num">{coll.total}</b><span>{coll.total === 1 ? 'medição que falta' : 'medições que faltam'} ({coll.perVisit} por visita)</span></div>
           <div><b className="num">{coll.weeks}</b><span>semanas, com {plan.perWeek} visitas por semana</span></div>
           <div><b className="num">{planDate(coll.end)}</b><span>{weekday(coll.end)} · última visita, em {coll.end.slice(0, 4)}</span></div>
         </div>
@@ -102,7 +102,7 @@ export default function Home({ data }: { data: Dataset }) {
           </div>
           <div>
             <h3 style={{ fontSize: 20, marginBottom: 6 }}>E se mudar o ritmo?</h3>
-            <p style={{ color: 'var(--color-muted)', marginTop: 0 }}>Quantas visitas e semanas para as {coll.total} medições, conforme quantas se coleta por dia.</p>
+            <p style={{ color: 'var(--color-muted)', marginTop: 0 }}>Quantas visitas e semanas para {coll.total === 1 ? 'a medição que falta' : `as ${coll.total} medições`}, conforme quantas se coleta por dia.</p>
             <table className="t scen">
               <thead><tr><th>Medições por visita</th><th>Visitas</th><th>Semanas</th></tr></thead>
               <tbody>
@@ -114,8 +114,8 @@ export default function Home({ data }: { data: Dataset }) {
                 ))}
               </tbody>
             </table>
-            <p style={{ color: 'var(--color-muted)', fontSize: 14, marginTop: 14 }}>Passar de 34 para {coll.perVisit} por visita adianta o fim em cerca de {String(Math.round((coll.scen.find((r) => r.per === 34)!.weeks - coll.weeks) * 10) / 10).replace('.', ',')} semanas.</p>
-            <h3 style={{ fontSize: 20, margin: '28px 0 10px' }}>Calendário das {coll.visits} visitas</h3>
+            <p style={{ color: 'var(--color-muted)', fontSize: 14, marginTop: 14 }}>{coll.visits > 1 && <>Passar de 34 para {coll.perVisit} por visita adianta o fim em cerca de {String(Math.round((coll.scen.find((r) => r.per === 34)!.weeks - coll.weeks) * 10) / 10).replace('.', ',')} semanas.</>}</p>
+            <h3 style={{ fontSize: 20, margin: '28px 0 10px' }}>{coll.visits === 1 ? 'Calendário da visita' : `Calendário das ${coll.visits} visitas`}</h3>
             <p style={{ color: 'var(--color-muted)', marginTop: 0, fontSize: 14 }}>Nos mesmos dias da semana das últimas coletas ({plan.weekdays.map((w) => WD[w]).join(' e ')}), a partir de {planDate(coll.dates[0])}.</p>
             <div className="cal">
               {coll.dates.map((d, i) => <span key={d} className={i === coll.dates.length - 1 ? 'last' : ''} title={`Visita ${i + 1} · ${weekday(d)}`}><small>{i + 1}</small>{planDate(d)}</span>)}

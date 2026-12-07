@@ -765,12 +765,12 @@
    "id": "atendimento-glaucoma",
    "label": "Recepção Glaucoma",
    "phase": "Chegada",
-   "n": 75,
-   "mean": 210.92,
-   "median": 147,
+   "n": 102,
+   "mean": 219.98,
+   "median": 167.5,
    "min": 37,
    "max": 1113,
-   "stdev": 169.6,
+   "stdev": 170.74,
    "samples": [
     {
      "row": 3,
@@ -1221,6 +1221,168 @@
      "obs": 75.0,
      "seconds": 222,
      "note": null
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 283,
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 387,
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 152,
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 110,
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 105,
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 709,
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 85,
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 68,
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 248,
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 273,
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 206,
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 95,
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 154,
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 173,
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 127,
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 482,
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 158,
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 197,
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 129,
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 222,
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 198,
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 196,
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": 99.0,
+     "seconds": 157,
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 519,
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 285,
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 721,
+     "note": null
     }
    ],
    "excluded": [],
@@ -1241,12 +1403,12 @@
    "id": "microscopia",
    "label": "Microscopia",
    "phase": "Exames",
-   "n": 26,
-   "mean": 182.31,
-   "median": 168.0,
+   "n": 147,
+   "mean": 201.9,
+   "median": 180,
    "min": 84,
-   "max": 421,
-   "stdev": 77.11,
+   "max": 780,
+   "stdev": 90.59,
    "samples": [
     {
      "row": 3,
@@ -1403,9 +1565,741 @@
      "obs": 26.0,
      "seconds": 118,
      "note": null
+    },
+    {
+     "row": 29,
+     "obs": 27.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": 28.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": 29.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": 30.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": 31.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": 32.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": 33.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": 34.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": 35.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": 36.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": 37.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": 38.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": 39.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": 40.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": 41.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": 42.0,
+     "seconds": 480,
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": 43.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": 44.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": 45.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": 46.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": 47.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": 48.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": 49.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": 50.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": 51.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": 52.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": 53.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": 54.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": 55.0,
+     "seconds": 780,
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": 56.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": 57.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": 58.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": 59.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": 60.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": 61.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": 62.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": 63.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": 64.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": 65.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": 66.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": 67.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": 68.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": 69.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": 70.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": 71.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": 72.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": 73.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": 74.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": 75.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 660,
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 160,
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": 99.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": 103.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 106,
+     "obs": 104.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 107,
+     "obs": 105.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 108,
+     "obs": 106.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 109,
+     "obs": 107.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 110,
+     "obs": 108.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 111,
+     "obs": 109.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 112,
+     "obs": 110.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 113,
+     "obs": 111.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 114,
+     "obs": 112.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 115,
+     "obs": 113.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 116,
+     "obs": 114.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 117,
+     "obs": 115.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 118,
+     "obs": 116.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 119,
+     "obs": 117.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 120,
+     "obs": 118.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 121,
+     "obs": 119.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 122,
+     "obs": 120.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 123,
+     "obs": 121.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 124,
+     "obs": 122.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 125,
+     "obs": 123.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 126,
+     "obs": 124.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 127,
+     "obs": 125.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 128,
+     "obs": 126.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 129,
+     "obs": 127.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 130,
+     "obs": 128.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 131,
+     "obs": 129.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 132,
+     "obs": 130.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 133,
+     "obs": 131.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 134,
+     "obs": 132.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 135,
+     "obs": 133.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 137,
+     "obs": 135.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 138,
+     "obs": 136.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 139,
+     "obs": 137.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 140,
+     "obs": 138.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 141,
+     "obs": 139.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 142,
+     "obs": 140.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 143,
+     "obs": 141.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 144,
+     "obs": 142.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 145,
+     "obs": 143.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 146,
+     "obs": 144.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 147,
+     "obs": 145.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 148,
+     "obs": 146.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 149,
+     "obs": 147.0,
+     "seconds": 120,
+     "note": null
+    },
+    {
+     "row": 150,
+     "obs": 148.0,
+     "seconds": 180,
+     "note": null
     }
    ],
-   "excluded": [],
+   "excluded": [
+    {
+     "row": 136,
+     "raw": "6:40:00",
+     "reason": "duração implausível (≥ 3 h); provável erro de digitação"
+    }
+   ],
    "source": "Colunas D–E",
    "kind": "cronometrado",
    "group": "principal",
@@ -1423,12 +2317,12 @@
    "id": "topografia",
    "label": "Topografia",
    "phase": "Exames",
-   "n": 79,
-   "mean": 357.11,
-   "median": 334,
+   "n": 136,
+   "mean": 345.09,
+   "median": 300.0,
    "min": 50,
    "max": 915,
-   "stdev": 168.77,
+   "stdev": 159.41,
    "samples": [
     {
      "row": 3,
@@ -1903,9 +2797,357 @@
      "obs": 79.0,
      "seconds": 440,
      "note": null
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 840,
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 600,
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 480,
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 480,
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 600,
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 420,
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 540,
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 420,
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": 99.0,
+     "seconds": 780,
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": 103.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 106,
+     "obs": 104.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 107,
+     "obs": 105.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 108,
+     "obs": 106.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 109,
+     "obs": 107.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 110,
+     "obs": 108.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 111,
+     "obs": 109.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 112,
+     "obs": 110.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 113,
+     "obs": 111.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 114,
+     "obs": 112.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 116,
+     "obs": 114.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 117,
+     "obs": 115.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 118,
+     "obs": 116.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 119,
+     "obs": 117.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 120,
+     "obs": 118.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 121,
+     "obs": 119.0,
+     "seconds": 540,
+     "note": null
+    },
+    {
+     "row": 122,
+     "obs": 120.0,
+     "seconds": 480,
+     "note": null
+    },
+    {
+     "row": 123,
+     "obs": 121.0,
+     "seconds": 420,
+     "note": null
+    },
+    {
+     "row": 124,
+     "obs": 122.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 125,
+     "obs": 123.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 126,
+     "obs": 124.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 127,
+     "obs": 125.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 128,
+     "obs": 126.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 129,
+     "obs": 127.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 130,
+     "obs": 128.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 131,
+     "obs": 129.0,
+     "seconds": 360,
+     "note": null
+    },
+    {
+     "row": 132,
+     "obs": 130.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 133,
+     "obs": 131.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 134,
+     "obs": 132.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 135,
+     "obs": 133.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 136,
+     "obs": 134.0,
+     "seconds": 240,
+     "note": null
+    },
+    {
+     "row": 137,
+     "obs": 135.0,
+     "seconds": 180,
+     "note": null
+    },
+    {
+     "row": 138,
+     "obs": 136.0,
+     "seconds": 300,
+     "note": null
+    },
+    {
+     "row": 139,
+     "obs": 137.0,
+     "seconds": 600,
+     "note": null
     }
    ],
-   "excluded": [],
+   "excluded": [
+    {
+     "row": 115,
+     "raw": "1 day, 1:00:00",
+     "reason": "duração implausível (≥ 3 h); provável erro de digitação"
+    }
+   ],
    "source": "Colunas G–H",
    "kind": "cronometrado",
    "group": "principal",
@@ -3228,12 +4470,12 @@
    "id": "glaucoma-consulta",
    "label": "Glaucoma Consulta",
    "phase": "Consulta",
-   "n": 65,
-   "mean": 574.02,
-   "median": 514,
-   "min": 142,
-   "max": 1490,
-   "stdev": 283.09,
+   "n": 107,
+   "mean": 591.94,
+   "median": 513,
+   "min": 69,
+   "max": 1875,
+   "stdev": 330.61,
    "samples": [
     {
      "row": 3,
@@ -3425,7 +4667,7 @@
      "row": 34,
      "obs": 32.0,
      "seconds": 1490,
-     "note": "Digitado em outro formato (24:50); lido como 24 min 50 s."
+     "note": null
     },
     {
      "row": 35,
@@ -3497,6 +4739,12 @@
      "row": 46,
      "obs": 44.0,
      "seconds": 758,
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": 45.0,
+     "seconds": 1800,
      "note": null
     },
     {
@@ -3624,16 +4872,256 @@
      "obs": 66.0,
      "seconds": 965,
      "note": "Clarice Dayrell"
-    }
-   ],
-   "excluded": [
+    },
     {
-     "row": 47,
-     "raw": "1 day, 6:00:00",
-     "reason": "duração implausível (≥ 3 h); provável erro de digitação"
+     "row": 69,
+     "obs": 67.0,
+     "seconds": 553,
+     "note": "André"
+    },
+    {
+     "row": 70,
+     "obs": 68.0,
+     "seconds": 149,
+     "note": "André"
+    },
+    {
+     "row": 71,
+     "obs": 69.0,
+     "seconds": 693,
+     "note": "André"
+    },
+    {
+     "row": 72,
+     "obs": 70.0,
+     "seconds": 383,
+     "note": "André"
+    },
+    {
+     "row": 73,
+     "obs": 71.0,
+     "seconds": 233,
+     "note": "André"
+    },
+    {
+     "row": 74,
+     "obs": 72.0,
+     "seconds": 190,
+     "note": "André"
+    },
+    {
+     "row": 75,
+     "obs": 73.0,
+     "seconds": 486,
+     "note": "André"
+    },
+    {
+     "row": 76,
+     "obs": 74.0,
+     "seconds": 396,
+     "note": "André"
+    },
+    {
+     "row": 77,
+     "obs": 75.0,
+     "seconds": 307,
+     "note": "André"
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 590,
+     "note": "André"
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 452,
+     "note": "André"
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 693,
+     "note": "André"
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 723,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 893,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 530,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 1077,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 69,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 429,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 564,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 1198,
+     "note": "Gustavo Muradas"
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 969,
+     "note": "Debora"
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 1425,
+     "note": "André"
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 591,
+     "note": "André"
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 371,
+     "note": "André"
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 702,
+     "note": "André"
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 340,
+     "note": "André"
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 489,
+     "note": "André"
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 1133,
+     "note": "Diego"
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 513,
+     "note": "Gustavo"
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 700,
+     "note": "Gustavo"
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 688,
+     "note": "Gustavo"
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 508,
+     "note": "Gustavo"
+    },
+    {
+     "row": 101,
+     "obs": 99.0,
+     "seconds": 344,
+     "note": "Gustavo"
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 1875,
+     "note": "Gustavo"
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 562,
+     "note": "daniela Faria"
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 485,
+     "note": "daniela Faria"
+    },
+    {
+     "row": 105,
+     "obs": 103.0,
+     "seconds": 392,
+     "note": "daniela Faria"
+    },
+    {
+     "row": 106,
+     "obs": 104.0,
+     "seconds": 438,
+     "note": "Clarice Dayrell"
+    },
+    {
+     "row": 107,
+     "obs": 105.0,
+     "seconds": 279,
+     "note": "Clarice Dayrell"
+    },
+    {
+     "row": 108,
+     "obs": 106.0,
+     "seconds": 333,
+     "note": "Clarice Dayrell"
+    },
+    {
+     "row": 109,
+     "obs": 107.0,
+     "seconds": 482,
+     "note": "Clarice Dayrell"
     }
    ],
-   "source": "Colunas P–Q",
+   "excluded": [],
+   "source": "Colunas T–U",
    "kind": "cronometrado",
    "group": "principal",
    "link": {
@@ -3649,58 +5137,616 @@
    "id": "cornea-consulta",
    "label": "Córnea Consulta",
    "phase": "Consulta",
-   "n": 7,
-   "mean": 807.57,
-   "median": 718,
-   "min": 294,
-   "max": 1509,
-   "stdev": 394.63,
+   "n": 100,
+   "mean": 752.05,
+   "median": 648.5,
+   "min": 120,
+   "max": 2593,
+   "stdev": 416.64,
    "samples": [
     {
      "row": 3,
-     "obs": null,
+     "obs": 1.0,
      "seconds": 579,
      "note": "Cristiana Campos"
     },
     {
      "row": 4,
-     "obs": null,
+     "obs": 2.0,
      "seconds": 294,
      "note": "Cristiana Campos"
     },
     {
      "row": 5,
-     "obs": null,
+     "obs": 3.0,
      "seconds": 583,
      "note": "Cristiana Campos"
     },
     {
      "row": 6,
-     "obs": null,
+     "obs": 4.0,
      "seconds": 1509,
      "note": "Cristiana Campos"
     },
     {
      "row": 7,
-     "obs": null,
+     "obs": 5.0,
      "seconds": 1035,
      "note": "Carlos Gustavo"
     },
     {
      "row": 8,
-     "obs": null,
+     "obs": 6.0,
      "seconds": 718,
      "note": "Rafael Canhestro"
     },
     {
      "row": 9,
-     "obs": null,
+     "obs": 7.0,
      "seconds": 935,
      "note": "Rafael Canhestro"
+    },
+    {
+     "row": 10,
+     "obs": 8.0,
+     "seconds": 465,
+     "note": "Carlos Gustavo"
+    },
+    {
+     "row": 11,
+     "obs": 9.0,
+     "seconds": 479,
+     "note": "Carlos Gustavo"
+    },
+    {
+     "row": 12,
+     "obs": 10.0,
+     "seconds": 536,
+     "note": "Afranio Martins"
+    },
+    {
+     "row": 13,
+     "obs": 11.0,
+     "seconds": 2335,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 14,
+     "obs": 12.0,
+     "seconds": 1463,
+     "note": "Cristiana Campos"
+    },
+    {
+     "row": 15,
+     "obs": 13.0,
+     "seconds": 1239,
+     "note": "Cristiana Campos"
+    },
+    {
+     "row": 16,
+     "obs": 14.0,
+     "seconds": 781,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 17,
+     "obs": 15.0,
+     "seconds": 775,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 18,
+     "obs": 16.0,
+     "seconds": 1279,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 19,
+     "obs": 17.0,
+     "seconds": 481,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 20,
+     "obs": 18.0,
+     "seconds": 614,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 21,
+     "obs": 19.0,
+     "seconds": 605,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 22,
+     "obs": 20.0,
+     "seconds": 490,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 23,
+     "obs": 21.0,
+     "seconds": 1124,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 24,
+     "obs": 22.0,
+     "seconds": 653,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 25,
+     "obs": 23.0,
+     "seconds": 865,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 26,
+     "obs": 24.0,
+     "seconds": 607,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 27,
+     "obs": 25.0,
+     "seconds": 759,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 28,
+     "obs": 26.0,
+     "seconds": 1040,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 29,
+     "obs": 27.0,
+     "seconds": 644,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 30,
+     "obs": 28.0,
+     "seconds": 1437,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 31,
+     "obs": 29.0,
+     "seconds": 879,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 32,
+     "obs": 30.0,
+     "seconds": 2593,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 33,
+     "obs": 31.0,
+     "seconds": 579,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 34,
+     "obs": 32.0,
+     "seconds": 1248,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 35,
+     "obs": 33.0,
+     "seconds": 525,
+     "note": "Vinicius"
+    },
+    {
+     "row": 36,
+     "obs": 34.0,
+     "seconds": 757,
+     "note": "Vinicius"
+    },
+    {
+     "row": 37,
+     "obs": 35.0,
+     "seconds": 1201,
+     "note": "Vinicius"
+    },
+    {
+     "row": 38,
+     "obs": 36.0,
+     "seconds": 480,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 39,
+     "obs": 37.0,
+     "seconds": 840,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 40,
+     "obs": 38.0,
+     "seconds": 360,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 41,
+     "obs": 39.0,
+     "seconds": 1020,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 42,
+     "obs": 40.0,
+     "seconds": 600,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 43,
+     "obs": 41.0,
+     "seconds": 420,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 44,
+     "obs": 42.0,
+     "seconds": 1200,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 45,
+     "obs": 43.0,
+     "seconds": 960,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 46,
+     "obs": 44.0,
+     "seconds": 120,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 47,
+     "obs": 45.0,
+     "seconds": 180,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 48,
+     "obs": 46.0,
+     "seconds": 360,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 49,
+     "obs": 47.0,
+     "seconds": 480,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 50,
+     "obs": 48.0,
+     "seconds": 300,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 51,
+     "obs": 49.0,
+     "seconds": 360,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 52,
+     "obs": 50.0,
+     "seconds": 180,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 53,
+     "obs": 51.0,
+     "seconds": 420,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 54,
+     "obs": 52.0,
+     "seconds": 360,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 55,
+     "obs": 53.0,
+     "seconds": 180,
+     "note": "Vinicius"
+    },
+    {
+     "row": 56,
+     "obs": 54.0,
+     "seconds": 360,
+     "note": "Vinicius"
+    },
+    {
+     "row": 57,
+     "obs": 55.0,
+     "seconds": 660,
+     "note": "Vinicius"
+    },
+    {
+     "row": 58,
+     "obs": 56.0,
+     "seconds": 480,
+     "note": "Vinicius"
+    },
+    {
+     "row": 59,
+     "obs": 57.0,
+     "seconds": 1140,
+     "note": "Vinicius"
+    },
+    {
+     "row": 60,
+     "obs": 58.0,
+     "seconds": 420,
+     "note": "Vinicius"
+    },
+    {
+     "row": 61,
+     "obs": 59.0,
+     "seconds": 960,
+     "note": "Vinicius"
+    },
+    {
+     "row": 62,
+     "obs": 60.0,
+     "seconds": 360,
+     "note": "Vinicius"
+    },
+    {
+     "row": 63,
+     "obs": 61.0,
+     "seconds": 480,
+     "note": "Vinicius"
+    },
+    {
+     "row": 64,
+     "obs": 62.0,
+     "seconds": 780,
+     "note": "Vinicius"
+    },
+    {
+     "row": 65,
+     "obs": 63.0,
+     "seconds": 1200,
+     "note": "Vinicius"
+    },
+    {
+     "row": 66,
+     "obs": 64.0,
+     "seconds": 120,
+     "note": "Vinicius"
+    },
+    {
+     "row": 67,
+     "obs": 65.0,
+     "seconds": 540,
+     "note": "Vinicius"
+    },
+    {
+     "row": 68,
+     "obs": 66.0,
+     "seconds": 720,
+     "note": "Vinicius"
+    },
+    {
+     "row": 69,
+     "obs": 67.0,
+     "seconds": 600,
+     "note": "Vinicius"
+    },
+    {
+     "row": 70,
+     "obs": 68.0,
+     "seconds": 600,
+     "note": "Vinicius"
+    },
+    {
+     "row": 71,
+     "obs": 69.0,
+     "seconds": 1080,
+     "note": "Vinicius"
+    },
+    {
+     "row": 72,
+     "obs": 70.0,
+     "seconds": 600,
+     "note": "Vinicius"
+    },
+    {
+     "row": 73,
+     "obs": 71.0,
+     "seconds": 840,
+     "note": "Vinicius"
+    },
+    {
+     "row": 74,
+     "obs": 72.0,
+     "seconds": 660,
+     "note": "Vinicius"
+    },
+    {
+     "row": 75,
+     "obs": 73.0,
+     "seconds": 1320,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 76,
+     "obs": 74.0,
+     "seconds": 1140,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 77,
+     "obs": 75.0,
+     "seconds": 600,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 1560,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 660,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 480,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 360,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 600,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 480,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 960,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 1200,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 1080,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 180,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 89,
+     "obs": 86.0,
+     "seconds": 738,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 90,
+     "obs": 87.0,
+     "seconds": 567,
+     "note": "Cristiana Campos"
+    },
+    {
+     "row": 91,
+     "obs": 88.0,
+     "seconds": 942,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 92,
+     "obs": 89.0,
+     "seconds": 480,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 93,
+     "obs": 90.0,
+     "seconds": 600,
+     "note": "Vinicius"
+    },
+    {
+     "row": 94,
+     "obs": 91.0,
+     "seconds": 1113,
+     "note": "Nancy Chang"
+    },
+    {
+     "row": 95,
+     "obs": 92.0,
+     "seconds": 420,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 96,
+     "obs": 93.0,
+     "seconds": 780,
+     "note": "Vinicius"
+    },
+    {
+     "row": 97,
+     "obs": 94.0,
+     "seconds": 684,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 98,
+     "obs": 95.0,
+     "seconds": 1265,
+     "note": "Cristiana Campos"
+    },
+    {
+     "row": 99,
+     "obs": 96.0,
+     "seconds": 360,
+     "note": "Vinicius"
+    },
+    {
+     "row": 100,
+     "obs": 97.0,
+     "seconds": 840,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 101,
+     "obs": 98.0,
+     "seconds": 540,
+     "note": "Luis Fernando"
+    },
+    {
+     "row": 102,
+     "obs": 99.0,
+     "seconds": 1010,
+     "note": "Rafael Canhestro"
+    },
+    {
+     "row": 103,
+     "obs": 100.0,
+     "seconds": 720,
+     "note": "Vinicius"
     }
    ],
    "excluded": [],
-   "source": "Colunas S–T",
+   "source": "Colunas W–X",
    "kind": "cronometrado",
    "group": "principal",
    "link": {
@@ -4922,7 +6968,7 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas AB–AD",
+   "source": "Colunas AF–AH",
    "kind": "cronometrado / início-fim",
    "group": "principal",
    "link": {
@@ -4932,6 +6978,853 @@
     ],
     "confidence": "provável",
     "note": "Exame obrigatório do glaucoma; o fluxograma reúne todos na mesma tarefa e a planilha mede cada um separadamente."
+   },
+   "process": "glaucoma"
+  },
+  {
+   "id": "pentacam",
+   "label": "Pentacam",
+   "phase": "Exames",
+   "n": 102,
+   "mean": 620,
+   "median": 540.0,
+   "min": 180,
+   "max": 1740,
+   "stdev": 292.76,
+   "samples": [
+    {
+     "row": 3,
+     "obs": 1.0,
+     "seconds": 480,
+     "start": "09:19",
+     "end": "09:27",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": 2.0,
+     "seconds": 480,
+     "start": "08:28",
+     "end": "08:36",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": 3.0,
+     "seconds": 300,
+     "start": "08:58",
+     "end": "09:03",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": 4.0,
+     "seconds": 300,
+     "start": "09:08",
+     "end": "09:13",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": 5.0,
+     "seconds": 600,
+     "start": "11:03",
+     "end": "11:13",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": 6.0,
+     "seconds": 660,
+     "start": "11:57",
+     "end": "12:08",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": 7.0,
+     "seconds": 540,
+     "start": "12:10",
+     "end": "12:19",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": 8.0,
+     "seconds": 480,
+     "start": "16:23",
+     "end": "16:31",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": 9.0,
+     "seconds": 600,
+     "start": "08:11",
+     "end": "08:21",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": 10.0,
+     "seconds": 540,
+     "start": "11:01",
+     "end": "11:10",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": 11.0,
+     "seconds": 540,
+     "start": "11:57",
+     "end": "12:06",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": 12.0,
+     "seconds": 480,
+     "start": "12:29",
+     "end": "12:37",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": 13.0,
+     "seconds": 480,
+     "start": "15:19",
+     "end": "15:27",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": 14.0,
+     "seconds": 360,
+     "start": "15:29",
+     "end": "15:35",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": 15.0,
+     "seconds": 480,
+     "start": "15:44",
+     "end": "15:52",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": 16.0,
+     "seconds": 1500,
+     "start": "08:20",
+     "end": "08:45",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": 17.0,
+     "seconds": 1740,
+     "start": "09:57",
+     "end": "10:26",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": 18.0,
+     "seconds": 540,
+     "start": "16:27",
+     "end": "16:36",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": 19.0,
+     "seconds": 420,
+     "start": "10:38",
+     "end": "10:45",
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": 20.0,
+     "seconds": 1500,
+     "start": "11:00",
+     "end": "11:25",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": 21.0,
+     "seconds": 420,
+     "start": "12:44",
+     "end": "12:51",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": 22.0,
+     "seconds": 1380,
+     "start": "14:35",
+     "end": "14:58",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": 23.0,
+     "seconds": 420,
+     "start": "15:07",
+     "end": "15:14",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": 24.0,
+     "seconds": 180,
+     "start": "16:39",
+     "end": "16:42",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": 25.0,
+     "seconds": 900,
+     "start": "10:16",
+     "end": "10:31",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": 26.0,
+     "seconds": 600,
+     "start": "11:58",
+     "end": "12:08",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": 27.0,
+     "seconds": 600,
+     "start": "12:34",
+     "end": "12:44",
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": 28.0,
+     "seconds": 300,
+     "start": "13:45",
+     "end": "13:50",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": 29.0,
+     "seconds": 600,
+     "start": "14:57",
+     "end": "15:07",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": 30.0,
+     "seconds": 480,
+     "start": "15:50",
+     "end": "15:58",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": 31.0,
+     "seconds": 480,
+     "start": "16:41",
+     "end": "16:49",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": 32.0,
+     "seconds": 720,
+     "start": "17:18",
+     "end": "17:30",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": 33.0,
+     "seconds": 840,
+     "start": "08:33",
+     "end": "08:47",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": 34.0,
+     "seconds": 480,
+     "start": "12:35",
+     "end": "12:43",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": 35.0,
+     "seconds": 660,
+     "start": "16:59",
+     "end": "17:10",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": 36.0,
+     "seconds": 780,
+     "start": "09:53",
+     "end": "10:06",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": 37.0,
+     "seconds": 360,
+     "start": "10:46",
+     "end": "10:52",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": 38.0,
+     "seconds": 1080,
+     "start": "13:39",
+     "end": "13:57",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": 39.0,
+     "seconds": 660,
+     "start": "14:38",
+     "end": "14:49",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": 40.0,
+     "seconds": 780,
+     "start": "15:11",
+     "end": "15:24",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": 41.0,
+     "seconds": 480,
+     "start": "15:24",
+     "end": "15:32",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": 42.0,
+     "seconds": 480,
+     "start": "15:57",
+     "end": "16:05",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": 43.0,
+     "seconds": 420,
+     "start": "16:37",
+     "end": "16:44",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": 44.0,
+     "seconds": 360,
+     "start": "17:16",
+     "end": "17:22",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": 45.0,
+     "seconds": 360,
+     "start": "09:59",
+     "end": "10:05",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": 46.0,
+     "seconds": 480,
+     "start": "10:10",
+     "end": "10:18",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": 47.0,
+     "seconds": 1080,
+     "start": "12:00",
+     "end": "12:18",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": 48.0,
+     "seconds": 420,
+     "start": "09:33",
+     "end": "09:40",
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": 49.0,
+     "seconds": 660,
+     "start": "09:43",
+     "end": "09:54",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": 50.0,
+     "seconds": 600,
+     "start": "10:00",
+     "end": "10:10",
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": 51.0,
+     "seconds": 360,
+     "start": "10:27",
+     "end": "10:33",
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": 52.0,
+     "seconds": 600,
+     "start": "12:00",
+     "end": "12:10",
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": 53.0,
+     "seconds": 600,
+     "start": "12:17",
+     "end": "12:27",
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": 54.0,
+     "seconds": 600,
+     "start": "13:58",
+     "end": "14:08",
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": 55.0,
+     "seconds": 780,
+     "start": "15:05",
+     "end": "15:18",
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": 56.0,
+     "seconds": 900,
+     "start": "15:59",
+     "end": "16:14",
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": 57.0,
+     "seconds": 540,
+     "start": "07:29",
+     "end": "07:38",
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": 59.0,
+     "seconds": 900,
+     "start": "09:30",
+     "end": "09:45",
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": 60.0,
+     "seconds": 480,
+     "start": "09:48",
+     "end": "09:56",
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": 61.0,
+     "seconds": 600,
+     "start": "09:59",
+     "end": "10:09",
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": 62.0,
+     "seconds": 480,
+     "start": "13:43",
+     "end": "13:51",
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": 63.0,
+     "seconds": 660,
+     "start": "15:01",
+     "end": "15:12",
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": 64.0,
+     "seconds": 420,
+     "start": "17:11",
+     "end": "17:18",
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": 65.0,
+     "seconds": 660,
+     "start": "17:29",
+     "end": "17:40",
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": 66.0,
+     "seconds": 720,
+     "start": "09:28",
+     "end": "09:40",
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": 67.0,
+     "seconds": 480,
+     "start": "10:39",
+     "end": "10:47",
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": 68.0,
+     "seconds": 1200,
+     "start": "11:15",
+     "end": "11:35",
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": 69.0,
+     "seconds": 660,
+     "start": "11:36",
+     "end": "11:47",
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": 70.0,
+     "seconds": 540,
+     "start": "13:05",
+     "end": "13:14",
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": 71.0,
+     "seconds": 1080,
+     "start": "08:22",
+     "end": "08:40",
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": 72.0,
+     "seconds": 540,
+     "start": "13:11",
+     "end": "13:20",
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": 73.0,
+     "seconds": 540,
+     "start": "13:35",
+     "end": "13:44",
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": 74.0,
+     "seconds": 540,
+     "start": "14:08",
+     "end": "14:17",
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": 75.0,
+     "seconds": 600,
+     "start": "17:19",
+     "end": "17:29",
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 360,
+     "start": "09:10",
+     "end": "09:16",
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 420,
+     "start": "09:22",
+     "end": "09:29",
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 480,
+     "start": "09:55",
+     "end": "10:03",
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 420,
+     "start": "10:06",
+     "end": "10:13",
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 540,
+     "start": "10:17",
+     "end": "10:26",
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 1140,
+     "start": "10:40",
+     "end": "10:59",
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": 82.0,
+     "seconds": 1500,
+     "start": "11:02",
+     "end": "11:27",
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 180,
+     "start": "09:17",
+     "end": "09:20",
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 540,
+     "start": "10:29",
+     "end": "10:38",
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 360,
+     "start": "11:00",
+     "end": "11:06",
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 1140,
+     "start": "11:40",
+     "end": "11:59",
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 480,
+     "start": "12:20",
+     "end": "12:28",
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 480,
+     "start": "13:47",
+     "end": "13:55",
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 1140,
+     "start": "14:20",
+     "end": "14:39",
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 480,
+     "start": "15:42",
+     "end": "15:50",
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 300,
+     "start": "15:54",
+     "end": "15:59",
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 360,
+     "start": "09:50",
+     "end": "09:56",
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 480,
+     "start": "13:20",
+     "end": "13:28",
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 600,
+     "start": "13:30",
+     "end": "13:40",
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 600,
+     "start": "09:00",
+     "end": "09:10",
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 480,
+     "start": "13:37",
+     "end": "13:45",
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 600,
+     "start": "12:06",
+     "end": "12:16",
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 840,
+     "start": "15:35",
+     "end": "15:49",
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 480,
+     "start": "15:57",
+     "end": "16:05",
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 660,
+     "start": "14:38",
+     "end": "14:49",
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 780,
+     "start": "15:05",
+     "end": "15:18",
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": 103.0,
+     "seconds": 480,
+     "start": "15:19",
+     "end": "15:27",
+     "note": null
+    },
+    {
+     "row": 106,
+     "obs": 104.0,
+     "seconds": 360,
+     "start": "15:29",
+     "end": "15:35",
+     "note": null
+    }
+   ],
+   "excluded": [
+    {
+     "row": 60,
+     "raw": "08:55 – 08:08",
+     "reason": "horário de fim anterior ao de início"
+    }
+   ],
+   "source": "Colunas Q–S",
+   "kind": "início / fim",
+   "group": "principal",
+   "link": {
+    "process": "glaucoma",
+    "nodes": [],
+    "lane": "Id_ddf0e9f8-6753-4d3b-a4da-15b5449a5e9c",
+    "confidence": "raia",
+    "note": "O fluxograma não detalha este exame individualmente; a medição é associada à raia “Exames”."
    },
    "process": "glaucoma"
   },
@@ -6012,7 +8905,7 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas V–X",
+   "source": "Colunas Z–AB",
    "kind": "início / fim",
    "group": "principal",
    "link": {
@@ -6029,12 +8922,12 @@
    "id": "paquimetria",
    "label": "Paquimetria corneana",
    "phase": "Exames",
-   "n": 73,
-   "mean": 69.86,
-   "median": 60,
+   "n": 100,
+   "mean": 69.6,
+   "median": 60.0,
    "min": 60,
    "max": 240,
-   "stdev": 34.66,
+   "stdev": 32.72,
    "samples": [
     {
      "row": 3,
@@ -6619,6 +9512,222 @@
      "start": "09:01",
      "end": "09:02",
      "note": null
+    },
+    {
+     "row": 78,
+     "obs": 76.0,
+     "seconds": 120,
+     "start": "15:25",
+     "end": "15:27",
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": 77.0,
+     "seconds": 60,
+     "start": "16:11",
+     "end": "16:12",
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": 78.0,
+     "seconds": 60,
+     "start": "13:33",
+     "end": "13:34",
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": 79.0,
+     "seconds": 60,
+     "start": "14:25",
+     "end": "14:26",
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": 80.0,
+     "seconds": 60,
+     "start": "15:30",
+     "end": "15:31",
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": 81.0,
+     "seconds": 120,
+     "start": "10:18",
+     "end": "10:20",
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": 83.0,
+     "seconds": 60,
+     "start": "10:43",
+     "end": "10:44",
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": 84.0,
+     "seconds": 60,
+     "start": "09:33",
+     "end": "09:34",
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": 85.0,
+     "seconds": 60,
+     "start": "09:20",
+     "end": "09:21",
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": 86.0,
+     "seconds": 180,
+     "start": "08:41",
+     "end": "08:44",
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": 87.0,
+     "seconds": 60,
+     "start": "08:43",
+     "end": "08:44",
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": 88.0,
+     "seconds": 60,
+     "start": "09:08",
+     "end": "09:09",
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": 89.0,
+     "seconds": 60,
+     "start": "08:34",
+     "end": "08:35",
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": 90.0,
+     "seconds": 60,
+     "start": "10:41",
+     "end": "10:42",
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": 91.0,
+     "seconds": 60,
+     "start": "13:33",
+     "end": "13:34",
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": 92.0,
+     "seconds": 60,
+     "start": "14:25",
+     "end": "14:26",
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": 93.0,
+     "seconds": 60,
+     "start": "08:37",
+     "end": "08:38",
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": 94.0,
+     "seconds": 60,
+     "start": "08:30",
+     "end": "08:31",
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": 95.0,
+     "seconds": 60,
+     "start": "07:29",
+     "end": "07:30",
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": 96.0,
+     "seconds": 60,
+     "start": "14:15",
+     "end": "14:16",
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": 97.0,
+     "seconds": 60,
+     "start": "14:27",
+     "end": "14:28",
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": 98.0,
+     "seconds": 60,
+     "start": "14:03",
+     "end": "14:04",
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": 99.0,
+     "seconds": 60,
+     "start": "14:53",
+     "end": "14:54",
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": 100.0,
+     "seconds": 60,
+     "start": "07:16",
+     "end": "07:17",
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": 101.0,
+     "seconds": 60,
+     "start": "07:58",
+     "end": "07:59",
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": 102.0,
+     "seconds": 60,
+     "start": "09:56",
+     "end": "09:57",
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": 103.0,
+     "seconds": 60,
+     "start": "07:49",
+     "end": "07:50",
+     "note": null
     }
    ],
    "excluded": [
@@ -6631,9 +9740,14 @@
      "row": 28,
      "raw": "09:45 – 09:45",
      "reason": "início e fim iguais (duração 0 s); não é uma medição válida"
+    },
+    {
+     "row": 84,
+     "raw": "09:45 – 09:45",
+     "reason": "início e fim iguais (duração 0 s); não é uma medição válida"
     }
    ],
-   "source": "Colunas Y–AA",
+   "source": "Colunas AC–AE",
    "kind": "início / fim",
    "group": "principal",
    "link": {
@@ -7707,7 +10821,7 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas AE–AG",
+   "source": "Colunas AI–AK",
    "kind": "início / fim",
    "group": "principal",
    "link": {
@@ -7719,440 +10833,6 @@
     "note": "Exame obrigatório do glaucoma; o fluxograma reúne todos na mesma tarefa e a planilha mede cada um separadamente."
    },
    "process": "glaucoma"
-  },
-  {
-   "id": "oct-retina",
-   "label": "OCT (Retina)",
-   "phase": "Retina",
-   "n": 51,
-   "mean": 184.71,
-   "median": 180,
-   "min": 60,
-   "max": 540,
-   "stdev": 98.11,
-   "samples": [
-    {
-     "row": 3,
-     "obs": null,
-     "seconds": 120,
-     "start": "07:34",
-     "end": "07:36",
-     "note": null
-    },
-    {
-     "row": 4,
-     "obs": null,
-     "seconds": 300,
-     "start": "07:53",
-     "end": "07:58",
-     "note": null
-    },
-    {
-     "row": 5,
-     "obs": null,
-     "seconds": 300,
-     "start": "08:37",
-     "end": "08:42",
-     "note": null
-    },
-    {
-     "row": 6,
-     "obs": null,
-     "seconds": 240,
-     "start": "08:49",
-     "end": "08:53",
-     "note": null
-    },
-    {
-     "row": 7,
-     "obs": null,
-     "seconds": 180,
-     "start": "09:20",
-     "end": "09:23",
-     "note": null
-    },
-    {
-     "row": 8,
-     "obs": null,
-     "seconds": 120,
-     "start": "09:25",
-     "end": "09:27",
-     "note": null
-    },
-    {
-     "row": 9,
-     "obs": null,
-     "seconds": 540,
-     "start": "09:31",
-     "end": "09:40",
-     "note": null
-    },
-    {
-     "row": 10,
-     "obs": null,
-     "seconds": 180,
-     "start": "10:02",
-     "end": "10:05",
-     "note": null
-    },
-    {
-     "row": 11,
-     "obs": null,
-     "seconds": 120,
-     "start": "11:18",
-     "end": "11:20",
-     "note": null
-    },
-    {
-     "row": 12,
-     "obs": null,
-     "seconds": 120,
-     "start": "13:23",
-     "end": "13:25",
-     "note": null
-    },
-    {
-     "row": 13,
-     "obs": null,
-     "seconds": 180,
-     "start": "13:57",
-     "end": "14:00",
-     "note": null
-    },
-    {
-     "row": 14,
-     "obs": null,
-     "seconds": 120,
-     "start": "14:30",
-     "end": "14:32",
-     "note": null
-    },
-    {
-     "row": 15,
-     "obs": null,
-     "seconds": 180,
-     "start": "14:34",
-     "end": "14:37",
-     "note": null
-    },
-    {
-     "row": 16,
-     "obs": null,
-     "seconds": 180,
-     "start": "15:07",
-     "end": "15:10",
-     "note": null
-    },
-    {
-     "row": 17,
-     "obs": null,
-     "seconds": 360,
-     "start": "15:20",
-     "end": "15:26",
-     "note": null
-    },
-    {
-     "row": 18,
-     "obs": null,
-     "seconds": 420,
-     "start": "15:28",
-     "end": "15:35",
-     "note": null
-    },
-    {
-     "row": 19,
-     "obs": null,
-     "seconds": 360,
-     "start": "15:44",
-     "end": "15:50",
-     "note": null
-    },
-    {
-     "row": 20,
-     "obs": null,
-     "seconds": 180,
-     "start": "07:33",
-     "end": "07:36",
-     "note": null
-    },
-    {
-     "row": 21,
-     "obs": null,
-     "seconds": 180,
-     "start": "07:37",
-     "end": "07:40",
-     "note": null
-    },
-    {
-     "row": 22,
-     "obs": null,
-     "seconds": 120,
-     "start": "07:42",
-     "end": "07:44",
-     "note": null
-    },
-    {
-     "row": 23,
-     "obs": null,
-     "seconds": 120,
-     "start": "08:27",
-     "end": "08:29",
-     "note": null
-    },
-    {
-     "row": 24,
-     "obs": null,
-     "seconds": 180,
-     "start": "08:30",
-     "end": "08:33",
-     "note": null
-    },
-    {
-     "row": 25,
-     "obs": null,
-     "seconds": 120,
-     "start": "08:36",
-     "end": "08:38",
-     "note": null
-    },
-    {
-     "row": 26,
-     "obs": null,
-     "seconds": 120,
-     "start": "09:59",
-     "end": "10:01",
-     "note": null
-    },
-    {
-     "row": 27,
-     "obs": null,
-     "seconds": 120,
-     "start": "10:12",
-     "end": "10:14",
-     "note": null
-    },
-    {
-     "row": 28,
-     "obs": null,
-     "seconds": 240,
-     "start": "12:00",
-     "end": "12:04",
-     "note": null
-    },
-    {
-     "row": 29,
-     "obs": null,
-     "seconds": 180,
-     "start": "12:06",
-     "end": "12:09",
-     "note": null
-    },
-    {
-     "row": 30,
-     "obs": null,
-     "seconds": 180,
-     "start": "12:10",
-     "end": "12:13",
-     "note": null
-    },
-    {
-     "row": 31,
-     "obs": null,
-     "seconds": 360,
-     "start": "14:00",
-     "end": "14:06",
-     "note": null
-    },
-    {
-     "row": 32,
-     "obs": null,
-     "seconds": 420,
-     "start": "14:08",
-     "end": "14:15",
-     "note": null
-    },
-    {
-     "row": 33,
-     "obs": null,
-     "seconds": 180,
-     "start": "14:26",
-     "end": "14:29",
-     "note": null
-    },
-    {
-     "row": 34,
-     "obs": null,
-     "seconds": 180,
-     "start": "14:39",
-     "end": "14:42",
-     "note": null
-    },
-    {
-     "row": 35,
-     "obs": null,
-     "seconds": 60,
-     "start": "14:52",
-     "end": "14:53",
-     "note": null
-    },
-    {
-     "row": 36,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:02",
-     "end": "15:04",
-     "note": null
-    },
-    {
-     "row": 37,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:04",
-     "end": "15:06",
-     "note": null
-    },
-    {
-     "row": 38,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:23",
-     "end": "15:25",
-     "note": null
-    },
-    {
-     "row": 39,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:25",
-     "end": "15:27",
-     "note": null
-    },
-    {
-     "row": 40,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:40",
-     "end": "15:42",
-     "note": null
-    },
-    {
-     "row": 41,
-     "obs": null,
-     "seconds": 120,
-     "start": "15:50",
-     "end": "15:52",
-     "note": null
-    },
-    {
-     "row": 42,
-     "obs": null,
-     "seconds": 120,
-     "start": "16:35",
-     "end": "16:37",
-     "note": null
-    },
-    {
-     "row": 43,
-     "obs": null,
-     "seconds": 120,
-     "start": "16:40",
-     "end": "16:42",
-     "note": null
-    },
-    {
-     "row": 44,
-     "obs": null,
-     "seconds": 120,
-     "start": "16:43",
-     "end": "16:45",
-     "note": null
-    },
-    {
-     "row": 45,
-     "obs": null,
-     "seconds": 120,
-     "start": "16:46",
-     "end": "16:48",
-     "note": null
-    },
-    {
-     "row": 46,
-     "obs": null,
-     "seconds": 180,
-     "start": "16:49",
-     "end": "16:52",
-     "note": null
-    },
-    {
-     "row": 47,
-     "obs": null,
-     "seconds": 240,
-     "start": "07:36",
-     "end": "07:40",
-     "note": null
-    },
-    {
-     "row": 48,
-     "obs": null,
-     "seconds": 120,
-     "start": "07:51",
-     "end": "07:53",
-     "note": null
-    },
-    {
-     "row": 49,
-     "obs": null,
-     "seconds": 120,
-     "start": "08:32",
-     "end": "08:34",
-     "note": null
-    },
-    {
-     "row": 50,
-     "obs": null,
-     "seconds": 120,
-     "start": "09:04",
-     "end": "09:06",
-     "note": null
-    },
-    {
-     "row": 51,
-     "obs": null,
-     "seconds": 180,
-     "start": "09:58",
-     "end": "10:01",
-     "note": null
-    },
-    {
-     "row": 52,
-     "obs": null,
-     "seconds": 180,
-     "start": "10:28",
-     "end": "10:31",
-     "note": null
-    },
-    {
-     "row": 53,
-     "obs": null,
-     "seconds": 120,
-     "start": "10:33",
-     "end": "10:35",
-     "note": null
-    }
-   ],
-   "excluded": [],
-   "source": "Colunas S–T",
-   "kind": "início / fim",
-   "group": "retina",
-   "link": {
-    "process": "retina",
-    "nodes": [
-     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
-    ],
-    "confidence": "provável",
-    "note": "O OCT é um dos exames do pedido feitos pelas técnicas."
-   },
-   "process": "retina"
   },
   {
    "id": "atendimento-cornea",
@@ -8863,7 +11543,7 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas AH–AJ",
+   "source": "Colunas AL–AN",
    "kind": "cronometrado / início-fim",
    "group": "principal",
    "link": {
@@ -8875,50 +11555,6 @@
     "note": "“Recepção Córnea” é o tempo da recepção do 1º andar para a córnea, associado à criação da ficha."
    },
    "process": "exame-de-cornea"
-  },
-  {
-   "id": "dilatacao",
-   "label": "Dilatação de colírio",
-   "phase": "Retina",
-   "n": 3,
-   "mean": 442.33,
-   "median": 558,
-   "min": 136,
-   "max": 633,
-   "stdev": 267.93,
-   "samples": [
-    {
-     "row": 3,
-     "obs": "1ª dilatação",
-     "seconds": 633,
-     "note": "Idosa"
-    },
-    {
-     "row": 3,
-     "obs": "2ª dilatação",
-     "seconds": 558,
-     "note": "Idosa"
-    },
-    {
-     "row": 3,
-     "obs": "3ª dilatação",
-     "seconds": 136,
-     "note": "Idosa"
-    }
-   ],
-   "excluded": [],
-   "source": "Colunas D–F",
-   "kind": "cronometrado",
-   "group": "retina",
-   "link": {
-    "process": "retina",
-    "nodes": [
-     "Id_12ef7ba3-b0f3-4da6-88a0-54bdd59436ec"
-    ],
-    "confidence": "provável",
-    "note": null
-   },
-   "process": "retina"
   },
   {
    "id": "consultorio-retina",
@@ -8987,45 +11623,13 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas H–I",
+   "source": "Colunas D–E",
    "kind": "cronometrado",
    "group": "retina",
    "link": {
     "process": "retina",
     "nodes": [
      "Id_eb7fb807-eab7-46b6-bd8a-cef0ba9dc364"
-    ],
-    "confidence": "provável",
-    "note": null
-   },
-   "process": "retina"
-  },
-  {
-   "id": "ecobiometria",
-   "label": "Ecobiometria / Ecografia",
-   "phase": "Retina",
-   "n": 1,
-   "mean": 598,
-   "median": 598,
-   "min": 598,
-   "max": 598,
-   "stdev": null,
-   "samples": [
-    {
-     "row": 3,
-     "obs": 1.0,
-     "seconds": 598,
-     "note": "Ultrassom"
-    }
-   ],
-   "excluded": [],
-   "source": "Colunas L–M",
-   "kind": "cronometrado",
-   "group": "retina",
-   "link": {
-    "process": "retina",
-    "nodes": [
-     "Id_8d9674ea-3e29-4ed4-a953-555594729089"
     ],
     "confidence": "provável",
     "note": null
@@ -9261,7 +11865,7 @@
     }
    ],
    "excluded": [],
-   "source": "Colunas P–Q",
+   "source": "Colunas G–H",
    "kind": "cronometrado",
    "group": "retina",
    "link": {
@@ -9271,6 +11875,2536 @@
     ],
     "confidence": "provável",
     "note": "“Recepção Retina” é o tempo na recepção, da chamada da senha à entrada do paciente."
+   },
+   "process": "retina"
+  },
+  {
+   "id": "oct-retina",
+   "label": "OCT (Retina)",
+   "phase": "Retina",
+   "n": 103,
+   "mean": 224.27,
+   "median": 180,
+   "min": 60,
+   "max": 2880,
+   "stdev": 282.42,
+   "samples": [
+    {
+     "row": 3,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:34",
+     "end": "07:36",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": null,
+     "seconds": 300,
+     "start": "07:53",
+     "end": "07:58",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:37",
+     "end": "08:42",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:49",
+     "end": "08:53",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:20",
+     "end": "09:23",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:25",
+     "end": "09:27",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": null,
+     "seconds": 540,
+     "start": "09:31",
+     "end": "09:40",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:02",
+     "end": "10:05",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": null,
+     "seconds": 120,
+     "start": "11:18",
+     "end": "11:20",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": null,
+     "seconds": 120,
+     "start": "13:23",
+     "end": "13:25",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:57",
+     "end": "14:00",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:30",
+     "end": "14:32",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:34",
+     "end": "14:37",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:07",
+     "end": "15:10",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 360,
+     "start": "15:20",
+     "end": "15:26",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 420,
+     "start": "15:28",
+     "end": "15:35",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 360,
+     "start": "15:44",
+     "end": "15:50",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:33",
+     "end": "07:36",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:37",
+     "end": "07:40",
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:42",
+     "end": "07:44",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:27",
+     "end": "08:29",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:30",
+     "end": "08:33",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:36",
+     "end": "08:38",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:59",
+     "end": "10:01",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:12",
+     "end": "10:14",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 240,
+     "start": "12:00",
+     "end": "12:04",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:06",
+     "end": "12:09",
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:10",
+     "end": "12:13",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 360,
+     "start": "14:00",
+     "end": "14:06",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 420,
+     "start": "14:08",
+     "end": "14:15",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:26",
+     "end": "14:29",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:39",
+     "end": "14:42",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 60,
+     "start": "14:52",
+     "end": "14:53",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:02",
+     "end": "15:04",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:04",
+     "end": "15:06",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:23",
+     "end": "15:25",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:25",
+     "end": "15:27",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:40",
+     "end": "15:42",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:50",
+     "end": "15:52",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:35",
+     "end": "16:37",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:40",
+     "end": "16:42",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:43",
+     "end": "16:45",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:46",
+     "end": "16:48",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 180,
+     "start": "16:49",
+     "end": "16:52",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 240,
+     "start": "07:36",
+     "end": "07:40",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:51",
+     "end": "07:53",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:32",
+     "end": "08:34",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:04",
+     "end": "09:06",
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:58",
+     "end": "10:01",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:28",
+     "end": "10:31",
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:33",
+     "end": "10:35",
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:50",
+     "end": "13:54",
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 360,
+     "start": "14:00",
+     "end": "14:06",
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:20",
+     "end": "14:24",
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:34",
+     "end": "15:37",
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:26",
+     "end": "07:29",
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:30",
+     "end": "07:33",
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:34",
+     "end": "07:36",
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:12",
+     "end": "08:16",
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:22",
+     "end": "08:25",
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:27",
+     "end": "08:29",
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:00",
+     "end": "09:03",
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:05",
+     "end": "09:09",
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:20",
+     "end": "09:24",
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:06",
+     "end": "10:10",
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:39",
+     "end": "12:42",
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:00",
+     "end": "15:02",
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:30",
+     "end": "15:33",
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": null,
+     "seconds": 480,
+     "start": "16:00",
+     "end": "16:08",
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:08",
+     "end": "16:10",
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:15",
+     "end": "07:18",
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:20",
+     "end": "07:23",
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": null,
+     "seconds": 360,
+     "start": "07:57",
+     "end": "08:03",
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:07",
+     "end": "08:10",
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:39",
+     "end": "08:42",
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:03",
+     "end": "09:06",
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:10",
+     "end": "09:12",
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:55",
+     "end": "11:03",
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": null,
+     "seconds": 600,
+     "start": "14:15",
+     "end": "14:25",
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:35",
+     "end": "14:37",
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:46",
+     "end": "09:50",
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:25",
+     "end": "07:28",
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": null,
+     "seconds": 360,
+     "start": "07:30",
+     "end": "07:36",
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:39",
+     "end": "07:41",
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": null,
+     "seconds": 2880,
+     "start": "07:05",
+     "end": "07:53",
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:05",
+     "end": "08:07",
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:27",
+     "end": "08:29",
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:31",
+     "end": "08:34",
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:55",
+     "end": "08:58",
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:43",
+     "end": "10:45",
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:53",
+     "end": "10:57",
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": null,
+     "seconds": 120,
+     "start": "11:00",
+     "end": "11:02",
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": null,
+     "seconds": 240,
+     "start": "07:18",
+     "end": "07:22",
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:19",
+     "end": "08:22",
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:23",
+     "end": "08:25",
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:25",
+     "end": "08:28",
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:55",
+     "end": "08:58",
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": null,
+     "seconds": 360,
+     "start": "10:40",
+     "end": "10:46",
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:50",
+     "end": "10:53",
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:38",
+     "end": "13:42",
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:45",
+     "end": "14:48",
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:55",
+     "end": "14:58",
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:20",
+     "end": "15:23",
+     "note": null
+    }
+   ],
+   "excluded": [],
+   "source": "Colunas J–K",
+   "kind": "início / fim",
+   "group": "retina",
+   "link": {
+    "process": "retina",
+    "nodes": [
+     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
+    ],
+    "confidence": "provável",
+    "note": "Um dos exames do pedido feitos pelas técnicas."
+   },
+   "process": "retina"
+  },
+  {
+   "id": "biometria-retina",
+   "label": "Biometria (Retina)",
+   "phase": "Retina",
+   "n": 48,
+   "mean": 323.75,
+   "median": 300.0,
+   "min": 60,
+   "max": 900,
+   "stdev": 169.14,
+   "samples": [
+    {
+     "row": 3,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:31",
+     "end": "09:36",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:47",
+     "end": "09:50",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:11",
+     "end": "10:14",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:38",
+     "end": "10:42",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": null,
+     "seconds": 300,
+     "start": "11:00",
+     "end": "11:05",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": null,
+     "seconds": 60,
+     "start": "12:42",
+     "end": "12:43",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": null,
+     "seconds": 300,
+     "start": "14:08",
+     "end": "14:13",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:23",
+     "end": "14:27",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:37",
+     "end": "14:40",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:24",
+     "end": "15:27",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 480,
+     "start": "17:10",
+     "end": "17:18",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 720,
+     "start": "08:20",
+     "end": "08:32",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 480,
+     "start": "09:39",
+     "end": "09:47",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:11",
+     "end": "11:14",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 240,
+     "start": "11:30",
+     "end": "11:34",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 480,
+     "start": "11:45",
+     "end": "11:53",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:54",
+     "end": "12:56",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 240,
+     "start": "15:13",
+     "end": "15:17",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 300,
+     "start": "16:34",
+     "end": "16:39",
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:36",
+     "end": "09:40",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:58",
+     "end": "10:03",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:11",
+     "end": "10:19",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:28",
+     "end": "12:31",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 540,
+     "start": "12:42",
+     "end": "12:51",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 300,
+     "start": "15:53",
+     "end": "15:58",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:06",
+     "end": "09:10",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:45",
+     "end": "09:55",
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 900,
+     "start": "10:00",
+     "end": "10:15",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:17",
+     "end": "10:25",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:30",
+     "end": "10:38",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 600,
+     "start": "10:50",
+     "end": "11:00",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 240,
+     "start": "12:25",
+     "end": "12:29",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 300,
+     "start": "13:30",
+     "end": "13:35",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 480,
+     "start": "16:00",
+     "end": "16:08",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 240,
+     "start": "12:35",
+     "end": "12:39",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 480,
+     "start": "13:00",
+     "end": "13:08",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 480,
+     "start": "08:47",
+     "end": "08:55",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:58",
+     "end": "09:02",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:20",
+     "end": "09:25",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 360,
+     "start": "10:02",
+     "end": "10:08",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:04",
+     "end": "13:08",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:39",
+     "end": "15:42",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:08",
+     "end": "16:10",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:39",
+     "end": "07:42",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 300,
+     "start": "08:32",
+     "end": "08:37",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 180,
+     "start": "12:53",
+     "end": "12:56",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:17",
+     "end": "14:20",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 300,
+     "start": "14:45",
+     "end": "14:50",
+     "note": null
+    }
+   ],
+   "excluded": [],
+   "source": "Colunas M–N",
+   "kind": "início / fim",
+   "group": "retina",
+   "link": {
+    "process": "retina",
+    "nodes": [
+     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
+    ],
+    "confidence": "provável",
+    "note": "Um dos exames do pedido feitos pelas técnicas."
+   },
+   "process": "retina"
+  },
+  {
+   "id": "opa-retina",
+   "label": "OPA (Retina)",
+   "phase": "Retina",
+   "n": 19,
+   "mean": 164.21,
+   "median": 120,
+   "min": 60,
+   "max": 300,
+   "stdev": 65.85,
+   "samples": [
+    {
+     "row": 3,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:18",
+     "end": "09:20",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:50",
+     "end": "09:52",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:15",
+     "end": "10:19",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:46",
+     "end": "12:48",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:45",
+     "end": "09:48",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:41",
+     "end": "09:43",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:02",
+     "end": "10:06",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:33",
+     "end": "12:35",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": null,
+     "seconds": 300,
+     "start": "12:51",
+     "end": "12:56",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:58",
+     "end": "16:01",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:10",
+     "end": "09:13",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:56",
+     "end": "09:58",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:24",
+     "end": "09:26",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:10",
+     "end": "10:12",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 60,
+     "start": "13:09",
+     "end": "13:10",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:37",
+     "end": "08:40",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:58",
+     "end": "13:00",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 300,
+     "start": "07:43",
+     "end": "07:48",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:15",
+     "end": "08:18",
+     "note": null
+    }
+   ],
+   "excluded": [],
+   "source": "Colunas P–Q",
+   "kind": "início / fim",
+   "group": "retina",
+   "link": {
+    "process": "retina",
+    "nodes": [
+     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
+    ],
+    "confidence": "provável",
+    "note": "Um dos exames do pedido feitos pelas técnicas."
+   },
+   "process": "retina"
+  },
+  {
+   "id": "angiografia-retina",
+   "label": "Angiografia (Retina)",
+   "phase": "Retina",
+   "n": 27,
+   "mean": 766.67,
+   "median": 600,
+   "min": 420,
+   "max": 4200,
+   "stdev": 704.91,
+   "samples": [
+    {
+     "row": 3,
+     "obs": null,
+     "seconds": 780,
+     "start": "09:51",
+     "end": "10:04",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": null,
+     "seconds": 1260,
+     "start": "07:46",
+     "end": "08:07",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:20",
+     "end": "13:30",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:35",
+     "end": "13:45",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:38",
+     "end": "13:48",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": null,
+     "seconds": 540,
+     "start": "14:19",
+     "end": "14:28",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": null,
+     "seconds": 600,
+     "start": "14:30",
+     "end": "14:40",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": null,
+     "seconds": 960,
+     "start": "14:44",
+     "end": "15:00",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": null,
+     "seconds": 420,
+     "start": "14:58",
+     "end": "15:05",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": null,
+     "seconds": 420,
+     "start": "15:08",
+     "end": "15:15",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 600,
+     "start": "15:23",
+     "end": "15:33",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 540,
+     "start": "09:22",
+     "end": "09:31",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:32",
+     "end": "10:40",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 600,
+     "start": "16:05",
+     "end": "16:15",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:25",
+     "end": "09:35",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 660,
+     "start": "15:40",
+     "end": "15:51",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 600,
+     "start": "16:10",
+     "end": "16:20",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 4200,
+     "start": "08:45",
+     "end": "09:55",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 600,
+     "start": "10:20",
+     "end": "10:30",
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:47",
+     "end": "13:57",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 600,
+     "start": "14:07",
+     "end": "14:17",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 660,
+     "start": "15:40",
+     "end": "15:51",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 720,
+     "start": "17:22",
+     "end": "17:34",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 600,
+     "start": "09:02",
+     "end": "09:12",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 600,
+     "start": "13:13",
+     "end": "13:23",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 600,
+     "start": "14:15",
+     "end": "14:25",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 660,
+     "start": "14:46",
+     "end": "14:57",
+     "note": null
+    }
+   ],
+   "excluded": [],
+   "source": "Colunas S–T",
+   "kind": "início / fim",
+   "group": "retina",
+   "link": {
+    "process": "retina",
+    "nodes": [
+     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
+    ],
+    "confidence": "provável",
+    "note": "Um dos exames do pedido feitos pelas técnicas."
+   },
+   "process": "retina"
+  },
+  {
+   "id": "retinografia-retina",
+   "label": "Retinografia (Retina)",
+   "phase": "Retina",
+   "n": 103,
+   "mean": 218.45,
+   "median": 180,
+   "min": 60,
+   "max": 4140,
+   "stdev": 398.51,
+   "samples": [
+    {
+     "row": 3,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:22",
+     "end": "08:25",
+     "note": null
+    },
+    {
+     "row": 4,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:10",
+     "end": "09:13",
+     "note": null
+    },
+    {
+     "row": 5,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:28",
+     "end": "10:30",
+     "note": null
+    },
+    {
+     "row": 6,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:36",
+     "end": "09:41",
+     "note": null
+    },
+    {
+     "row": 7,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:51",
+     "end": "09:55",
+     "note": null
+    },
+    {
+     "row": 8,
+     "obs": null,
+     "seconds": 120,
+     "start": "13:30",
+     "end": "13:32",
+     "note": null
+    },
+    {
+     "row": 9,
+     "obs": null,
+     "seconds": 120,
+     "start": "13:45",
+     "end": "13:47",
+     "note": null
+    },
+    {
+     "row": 10,
+     "obs": null,
+     "seconds": 360,
+     "start": "14:23",
+     "end": "14:29",
+     "note": null
+    },
+    {
+     "row": 11,
+     "obs": null,
+     "seconds": 540,
+     "start": "15:30",
+     "end": "15:39",
+     "note": null
+    },
+    {
+     "row": 12,
+     "obs": null,
+     "seconds": 4140,
+     "start": "14:50",
+     "end": "15:59",
+     "note": null
+    },
+    {
+     "row": 13,
+     "obs": null,
+     "seconds": 120,
+     "start": "12:43",
+     "end": "12:45",
+     "note": null
+    },
+    {
+     "row": 14,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:30",
+     "end": "14:33",
+     "note": null
+    },
+    {
+     "row": 15,
+     "obs": null,
+     "seconds": 300,
+     "start": "10:20",
+     "end": "10:25",
+     "note": null
+    },
+    {
+     "row": 16,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:32",
+     "end": "10:36",
+     "note": null
+    },
+    {
+     "row": 17,
+     "obs": null,
+     "seconds": 360,
+     "start": "16:39",
+     "end": "16:45",
+     "note": null
+    },
+    {
+     "row": 18,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:50",
+     "end": "15:53",
+     "note": null
+    },
+    {
+     "row": 19,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:08",
+     "end": "14:11",
+     "note": null
+    },
+    {
+     "row": 20,
+     "obs": null,
+     "seconds": 240,
+     "start": "14:22",
+     "end": "14:26",
+     "note": null
+    },
+    {
+     "row": 21,
+     "obs": null,
+     "seconds": 180,
+     "start": "15:05",
+     "end": "15:08",
+     "note": null
+    },
+    {
+     "row": 22,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:45",
+     "end": "14:47",
+     "note": null
+    },
+    {
+     "row": 23,
+     "obs": null,
+     "seconds": 180,
+     "start": "14:35",
+     "end": "14:38",
+     "note": null
+    },
+    {
+     "row": 24,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:48",
+     "end": "08:52",
+     "note": null
+    },
+    {
+     "row": 25,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:57",
+     "end": "08:59",
+     "note": null
+    },
+    {
+     "row": 26,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:35",
+     "end": "09:37",
+     "note": null
+    },
+    {
+     "row": 27,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:45",
+     "end": "08:47",
+     "note": null
+    },
+    {
+     "row": 28,
+     "obs": null,
+     "seconds": 300,
+     "start": "09:05",
+     "end": "09:10",
+     "note": null
+    },
+    {
+     "row": 29,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:21",
+     "end": "08:25",
+     "note": null
+    },
+    {
+     "row": 30,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:17",
+     "end": "08:20",
+     "note": null
+    },
+    {
+     "row": 31,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:58",
+     "end": "10:00",
+     "note": null
+    },
+    {
+     "row": 32,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:43",
+     "end": "09:46",
+     "note": null
+    },
+    {
+     "row": 33,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:26",
+     "end": "08:29",
+     "note": null
+    },
+    {
+     "row": 34,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:35",
+     "end": "08:38",
+     "note": null
+    },
+    {
+     "row": 35,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:59",
+     "end": "14:02",
+     "note": null
+    },
+    {
+     "row": 36,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:15",
+     "end": "14:17",
+     "note": null
+    },
+    {
+     "row": 37,
+     "obs": null,
+     "seconds": 120,
+     "start": "13:39",
+     "end": "13:41",
+     "note": null
+    },
+    {
+     "row": 38,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:30",
+     "end": "14:32",
+     "note": null
+    },
+    {
+     "row": 39,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:27",
+     "end": "14:29",
+     "note": null
+    },
+    {
+     "row": 40,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:00",
+     "end": "15:02",
+     "note": null
+    },
+    {
+     "row": 41,
+     "obs": null,
+     "seconds": 240,
+     "start": "15:20",
+     "end": "15:24",
+     "note": null
+    },
+    {
+     "row": 42,
+     "obs": null,
+     "seconds": 180,
+     "start": "13:38",
+     "end": "13:41",
+     "note": null
+    },
+    {
+     "row": 43,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:06",
+     "end": "15:08",
+     "note": null
+    },
+    {
+     "row": 44,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:18",
+     "end": "08:20",
+     "note": null
+    },
+    {
+     "row": 45,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:15",
+     "end": "10:18",
+     "note": null
+    },
+    {
+     "row": 46,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:41",
+     "end": "10:43",
+     "note": null
+    },
+    {
+     "row": 47,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:29",
+     "end": "10:32",
+     "note": null
+    },
+    {
+     "row": 48,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:09",
+     "end": "09:12",
+     "note": null
+    },
+    {
+     "row": 49,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:03",
+     "end": "07:05",
+     "note": null
+    },
+    {
+     "row": 50,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:30",
+     "end": "09:33",
+     "note": null
+    },
+    {
+     "row": 51,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:40",
+     "end": "07:42",
+     "note": null
+    },
+    {
+     "row": 52,
+     "obs": null,
+     "seconds": 180,
+     "start": "06:52",
+     "end": "06:55",
+     "note": null
+    },
+    {
+     "row": 53,
+     "obs": null,
+     "seconds": 240,
+     "start": "10:32",
+     "end": "10:36",
+     "note": null
+    },
+    {
+     "row": 54,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:51",
+     "end": "08:55",
+     "note": null
+    },
+    {
+     "row": 55,
+     "obs": null,
+     "seconds": 120,
+     "start": "14:38",
+     "end": "14:40",
+     "note": null
+    },
+    {
+     "row": 56,
+     "obs": null,
+     "seconds": 240,
+     "start": "13:36",
+     "end": "13:40",
+     "note": null
+    },
+    {
+     "row": 57,
+     "obs": null,
+     "seconds": 120,
+     "start": "13:09",
+     "end": "13:11",
+     "note": null
+    },
+    {
+     "row": 58,
+     "obs": null,
+     "seconds": 120,
+     "start": "15:52",
+     "end": "15:54",
+     "note": null
+    },
+    {
+     "row": 59,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:01",
+     "end": "08:04",
+     "note": null
+    },
+    {
+     "row": 60,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:18",
+     "end": "09:20",
+     "note": null
+    },
+    {
+     "row": 61,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:41",
+     "end": "08:44",
+     "note": null
+    },
+    {
+     "row": 62,
+     "obs": null,
+     "seconds": 120,
+     "start": "06:42",
+     "end": "06:44",
+     "note": null
+    },
+    {
+     "row": 63,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:17",
+     "end": "07:19",
+     "note": null
+    },
+    {
+     "row": 64,
+     "obs": null,
+     "seconds": 240,
+     "start": "07:10",
+     "end": "07:14",
+     "note": null
+    },
+    {
+     "row": 65,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:41",
+     "end": "08:43",
+     "note": null
+    },
+    {
+     "row": 66,
+     "obs": null,
+     "seconds": 300,
+     "start": "12:00",
+     "end": "12:05",
+     "note": null
+    },
+    {
+     "row": 67,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:45",
+     "end": "07:48",
+     "note": null
+    },
+    {
+     "row": 68,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:27",
+     "end": "09:29",
+     "note": null
+    },
+    {
+     "row": 69,
+     "obs": null,
+     "seconds": 120,
+     "start": "11:28",
+     "end": "11:30",
+     "note": null
+    },
+    {
+     "row": 70,
+     "obs": null,
+     "seconds": 60,
+     "start": "11:03",
+     "end": "11:04",
+     "note": null
+    },
+    {
+     "row": 71,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:29",
+     "end": "10:31",
+     "note": null
+    },
+    {
+     "row": 72,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:53",
+     "end": "09:56",
+     "note": null
+    },
+    {
+     "row": 73,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:05",
+     "end": "09:08",
+     "note": null
+    },
+    {
+     "row": 74,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:31",
+     "end": "08:33",
+     "note": null
+    },
+    {
+     "row": 75,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:38",
+     "end": "10:40",
+     "note": null
+    },
+    {
+     "row": 76,
+     "obs": null,
+     "seconds": 180,
+     "start": "11:18",
+     "end": "11:21",
+     "note": null
+    },
+    {
+     "row": 77,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:23",
+     "end": "10:26",
+     "note": null
+    },
+    {
+     "row": 78,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:05",
+     "end": "08:07",
+     "note": null
+    },
+    {
+     "row": 79,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:10",
+     "end": "09:14",
+     "note": null
+    },
+    {
+     "row": 80,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:45",
+     "end": "08:48",
+     "note": null
+    },
+    {
+     "row": 81,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:18",
+     "end": "08:20",
+     "note": null
+    },
+    {
+     "row": 82,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:15",
+     "end": "10:18",
+     "note": null
+    },
+    {
+     "row": 83,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:41",
+     "end": "10:43",
+     "note": null
+    },
+    {
+     "row": 84,
+     "obs": null,
+     "seconds": 180,
+     "start": "10:29",
+     "end": "10:32",
+     "note": null
+    },
+    {
+     "row": 85,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:09",
+     "end": "09:12",
+     "note": null
+    },
+    {
+     "row": 86,
+     "obs": null,
+     "seconds": 120,
+     "start": "08:11",
+     "end": "08:13",
+     "note": null
+    },
+    {
+     "row": 87,
+     "obs": null,
+     "seconds": 120,
+     "start": "09:05",
+     "end": "09:07",
+     "note": null
+    },
+    {
+     "row": 88,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:34",
+     "end": "09:37",
+     "note": null
+    },
+    {
+     "row": 89,
+     "obs": null,
+     "seconds": 180,
+     "start": "08:41",
+     "end": "08:44",
+     "note": null
+    },
+    {
+     "row": 90,
+     "obs": null,
+     "seconds": 120,
+     "start": "07:30",
+     "end": "07:32",
+     "note": null
+    },
+    {
+     "row": 91,
+     "obs": null,
+     "seconds": 180,
+     "start": "07:40",
+     "end": "07:43",
+     "note": null
+    },
+    {
+     "row": 92,
+     "obs": null,
+     "seconds": 60,
+     "start": "15:56",
+     "end": "15:57",
+     "note": null
+    },
+    {
+     "row": 93,
+     "obs": null,
+     "seconds": 120,
+     "start": "16:23",
+     "end": "16:25",
+     "note": null
+    },
+    {
+     "row": 94,
+     "obs": null,
+     "seconds": 240,
+     "start": "15:32",
+     "end": "15:36",
+     "note": null
+    },
+    {
+     "row": 95,
+     "obs": null,
+     "seconds": 240,
+     "start": "19:53",
+     "end": "19:57",
+     "note": null
+    },
+    {
+     "row": 96,
+     "obs": null,
+     "seconds": 120,
+     "start": "10:24",
+     "end": "10:26",
+     "note": null
+    },
+    {
+     "row": 97,
+     "obs": null,
+     "seconds": 240,
+     "start": "09:11",
+     "end": "09:15",
+     "note": null
+    },
+    {
+     "row": 98,
+     "obs": null,
+     "seconds": 60,
+     "start": "10:11",
+     "end": "10:12",
+     "note": null
+    },
+    {
+     "row": 99,
+     "obs": null,
+     "seconds": 60,
+     "start": "13:18",
+     "end": "13:19",
+     "note": null
+    },
+    {
+     "row": 100,
+     "obs": null,
+     "seconds": 180,
+     "start": "09:32",
+     "end": "09:35",
+     "note": null
+    },
+    {
+     "row": 101,
+     "obs": null,
+     "seconds": 420,
+     "start": "08:00",
+     "end": "08:07",
+     "note": null
+    },
+    {
+     "row": 102,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:11",
+     "end": "08:15",
+     "note": null
+    },
+    {
+     "row": 103,
+     "obs": null,
+     "seconds": 300,
+     "start": "07:33",
+     "end": "07:38",
+     "note": null
+    },
+    {
+     "row": 104,
+     "obs": null,
+     "seconds": 240,
+     "start": "08:35",
+     "end": "08:39",
+     "note": null
+    },
+    {
+     "row": 105,
+     "obs": null,
+     "seconds": 480,
+     "start": "10:11",
+     "end": "10:19",
+     "note": null
+    }
+   ],
+   "excluded": [],
+   "source": "Colunas V–W",
+   "kind": "início / fim",
+   "group": "retina",
+   "link": {
+    "process": "retina",
+    "nodes": [
+     "Id_45eaca1e-c30c-444c-a211-534b9649e813"
+    ],
+    "confidence": "provável",
+    "note": "Um dos exames do pedido feitos pelas técnicas."
    },
    "process": "retina"
   }
@@ -9296,23 +14430,23 @@
    {
     "id": "atendimento-glaucoma",
     "label": "Recepção Glaucoma",
-    "n": 75,
-    "missing": 25,
-    "visits": 1
+    "n": 102,
+    "missing": 0,
+    "visits": 0
    },
    {
     "id": "microscopia",
     "label": "Microscopia",
-    "n": 26,
-    "missing": 74,
-    "visits": 3
+    "n": 147,
+    "missing": 0,
+    "visits": 0
    },
    {
     "id": "topografia",
     "label": "Topografia",
-    "n": 79,
-    "missing": 21,
-    "visits": 1
+    "n": 136,
+    "missing": 0,
+    "visits": 0
    },
    {
     "id": "tonometria-sopro",
@@ -9331,16 +14465,23 @@
    {
     "id": "glaucoma-consulta",
     "label": "Glaucoma Consulta",
-    "n": 65,
-    "missing": 35,
-    "visits": 1
+    "n": 107,
+    "missing": 0,
+    "visits": 0
    },
    {
     "id": "cornea-consulta",
     "label": "Córnea Consulta",
-    "n": 7,
-    "missing": 93,
-    "visits": 3
+    "n": 100,
+    "missing": 0,
+    "visits": 0
+   },
+   {
+    "id": "pentacam",
+    "label": "Pentacam",
+    "n": 102,
+    "missing": 0,
+    "visits": 0
    },
    {
     "id": "atendimento-cornea",
@@ -9350,52 +14491,34 @@
     "visits": 1
    }
   ],
-  "visits": 3,
+  "visits": 1,
   "schedule": [
    {
     "n": 1,
     "date": "2026-10-08",
     "closes": [
-     "Recepção Glaucoma",
-     "Topografia",
-     "Glaucoma Consulta",
      "Recepção Córnea"
-    ],
-    "lowest": 42
-   },
-   {
-    "n": 2,
-    "date": "2026-10-09",
-    "closes": [],
-    "lowest": 77
-   },
-   {
-    "n": 3,
-    "date": "2026-10-15",
-    "closes": [
-     "Microscopia",
-     "Córnea Consulta"
     ],
     "lowest": 100
    }
   ],
   "lastDone": "2026-10-02",
-  "end": "2026-10-15",
-  "next": "2026-10-16",
+  "end": "2026-10-08",
+  "next": "2026-10-09",
   "bottleneck": [
-   "Microscopia",
-   "Córnea Consulta"
+   "Recepção Córnea"
   ],
   "weekdays": [
    3,
    4
   ],
-  "start": "2026-11-19"
+  "start": "2026-12-10"
  },
  "emptySteps": [],
  "laneSteps": {
   "Id_ddf0e9f8-6753-4d3b-a4da-15b5449a5e9c": [
-   "topografia"
+   "topografia",
+   "pentacam"
   ],
   "Id_1c732e4a-9f54-4fa9-8d5f-bb048ad78a43": [
    "glaucoma-consulta"

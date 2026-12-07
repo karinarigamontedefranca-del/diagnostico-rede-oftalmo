@@ -283,6 +283,8 @@ FIRST = 3
 def mmss(v):
     if isinstance(v, str) and re.fullmatch(r'\d{1,3}[:;.]\d{2}', v.strip()):   # digitado como texto: “25:09” = 25 min 9 s
         m, sec = re.split(r'[:;.]', v.strip()); return int(m) * 60 + int(sec)
+    if isinstance(v, str) and re.fullmatch(r'\d{1,3}\s*min', v.strip(), re.I):   # “26 min”
+        return int(re.match(r'\d+', v.strip()).group()) * 60
     return v.hour * 60 + v.minute if isinstance(v, datetime.time) else None
 def tod(v):
     if isinstance(v, str) and re.fullmatch(r'\d{1,2}[;.]\d{2}', v.strip()):   # erro de digitação: “09;05” = 09:05
@@ -337,8 +339,8 @@ for id_, label, phase, cn, ct, co in [
   ('topografia', 'Topografia', 'Exames', 'G', 'H', 'I'),
   ('tonometria-sopro', 'Tonometria de sopro', 'Exames', 'J', 'K', 'L'),
   ('auto-refratario', 'Auto refratário', 'Exames', 'M', 'N', 'O'),
-  ('glaucoma-consulta', 'Glaucoma Consulta', 'Consulta', 'P', 'Q', 'R'),
-  ('cornea-consulta', 'Córnea Consulta', 'Consulta', 'S', 'T', 'U')]:
+  ('glaucoma-consulta', 'Glaucoma Consulta', 'Consulta', 'T', 'U', 'V'),
+  ('cornea-consulta', 'Córnea Consulta', 'Consulta', 'W', 'X', 'Y')]:
     direct(W1, id_, label, phase, cn, ct, co)
 # --- Recepção (Portaria): aba 2ºandar, colunas A (nº) e B (tempo)
 direct(W2, 'recepcao', 'Recepção (Portaria)', 'Chegada', 'A', 'B')
@@ -348,7 +350,7 @@ steps.insert(0, steps.pop())
 # --- Campo visual: início/fim; nas linhas sem horário ("x") vale a duração cronometrada (coluna AA)
 smp, exc = [], []
 for r in rows_of(W1):
-    a, b, d = cell(W1, 'AB', r), cell(W1, 'AC', r), cell(W1, 'AD', r)
+    a, b, d = cell(W1, 'AF', r), cell(W1, 'AG', r), cell(W1, 'AH', r)
     ta, tb = tod(a), tod(b)
     if ta is not None and tb is not None:
         calc = tb - ta
@@ -359,36 +361,34 @@ for r in rows_of(W1):
         smp.append(item)
     elif a == 'x' and isinstance(d, datetime.time):
         smp.append(dict(row=r, obs=cell(W1, 'A', r), seconds=mmss(d), note='Tempo cronometrado direto (sem horário de início/fim)'))
-add_step('campo-visual', 'Campo visual', 'Exames', smp, exc, source='Colunas AB–AD', kind='cronometrado / início-fim')
+add_step('campo-visual', 'Campo visual', 'Exames', smp, exc, source='Colunas AF–AH', kind='cronometrado / início-fim')
 
-start_end(W1, 'oct', 'OCT', 'Exames', 'V', 'W', 'X')
-start_end(W1, 'paquimetria', 'Paquimetria corneana', 'Exames', 'Y', 'Z', 'AA')
-start_end(W1, 'retinografia', 'Retinografia', 'Exames', 'AE', 'AF', 'AG')
-start_end(W2, 'oct-retina', 'OCT (Retina)', 'Retina', 'S', 'T', 'T', obs_col=None)
+start_end(W1, 'pentacam', 'Pentacam', 'Exames', 'Q', 'R', 'S')
+start_end(W1, 'oct', 'OCT', 'Exames', 'Z', 'AA', 'AB')
+start_end(W1, 'paquimetria', 'Paquimetria corneana', 'Exames', 'AC', 'AD', 'AE')
+start_end(W1, 'retinografia', 'Retinografia', 'Exames', 'AI', 'AJ', 'AK')
 
 # --- Atendimento Córnea (antes "Pós-consulta"): tempo de atendimento (AH) + início/fim quando houver
 smp, exc = [], []
 for r in rows_of(W1):
-    v = cell(W1, 'AJ', r)
+    v = cell(W1, 'AN', r)
     if v in (None, ''): continue
     sx = mmss(v)
     if sx is None: exc.append(dict(row=r, raw=str(v), reason='valor não é uma duração')); continue
-    a, b = cell(W1, 'AH', r), cell(W1, 'AI', r)
+    a, b = cell(W1, 'AL', r), cell(W1, 'AM', r)
     item = dict(row=r, obs=cell(W1, 'A', r), seconds=sx, note=None)
     if tod(a) is not None and tod(b) is not None: item.update(start=hhmm(a), end=hhmm(b))
     smp.append(item)
-add_step('atendimento-cornea', 'Recepção Córnea', 'Córnea', smp, exc, source='Colunas AH–AJ', kind='cronometrado / início-fim')
+add_step('atendimento-cornea', 'Recepção Córnea', 'Córnea', smp, exc, source='Colunas AL–AN', kind='cronometrado / início-fim')
 # --- 2º andar: Retina
-smp = []
-for col, nome in (('D', '1ª dilatação'), ('E', '2ª dilatação'), ('F', '3ª dilatação')):
-    for r in rows_of(W2):
-        v = cell(W2, col, r)
-        if mmss(v) is not None: smp.append(dict(row=r, obs=nome, seconds=mmss(v), note=clean(cell(W2, 'G', r)) if cell(W2, 'G', r) else None))
-add_step('dilatacao', 'Dilatação de colírio', 'Retina', smp, [], source='Colunas D–F', kind='cronometrado')
-direct(W2, 'consultorio-retina', 'Consultório Retina', 'Retina', 'H', 'I', 'K')
-direct(W2, 'ecobiometria', 'Ecobiometria / Ecografia', 'Retina', 'L', 'M', 'O')
-direct(W2, 'atendimento-retina', 'Recepção Retina', 'Retina', 'P', 'Q', None)
-RETINA = {'dilatacao', 'consultorio-retina', 'ecobiometria', 'atendimento-retina', 'oct-retina'}
+direct(W2, 'consultorio-retina', 'Consultório Retina', 'Retina', 'D', 'E', 'F')
+direct(W2, 'atendimento-retina', 'Recepção Retina', 'Retina', 'G', 'H', None)
+start_end(W2, 'oct-retina', 'OCT (Retina)', 'Retina', 'J', 'K', 'K', obs_col=None)
+start_end(W2, 'biometria-retina', 'Biometria (Retina)', 'Retina', 'M', 'N', 'N', obs_col=None)
+start_end(W2, 'opa-retina', 'OPA (Retina)', 'Retina', 'P', 'Q', 'Q', obs_col=None)
+start_end(W2, 'angiografia-retina', 'Angiografia (Retina)', 'Retina', 'S', 'T', 'T', obs_col=None)
+start_end(W2, 'retinografia-retina', 'Retinografia (Retina)', 'Retina', 'V', 'W', 'W', obs_col=None)
+RETINA = {'consultorio-retina', 'atendimento-retina', 'oct-retina', 'biometria-retina', 'opa-retina', 'angiografia-retina', 'retinografia-retina'}
 empty_steps = []
 
 # ---------------------------------------------------------------- associação etapa-do-fluxograma ↔ medição
@@ -420,16 +420,14 @@ LINK = {
 }
 RETLINK = {
   'atendimento-retina': dict(process='retina', nodes=[rnode('Recepcionista chama a senha')], confidence='provável', note='“Recepção Retina” é o tempo na recepção, da chamada da senha à entrada do paciente.'),
-  'dilatacao': dict(process='retina', nodes=[rnode('Técnicas dilatam')], confidence='provável', note=None),
-  'oct-retina': dict(process='retina', nodes=[rnode('Técnicas realizam os exames do pedido')], confidence='provável', note='O OCT é um dos exames do pedido feitos pelas técnicas.'),
+  **{k: dict(process='retina', nodes=[rnode('Técnicas realizam os exames do pedido')], confidence='provável', note='Um dos exames do pedido feitos pelas técnicas.') for k in ('oct-retina', 'biometria-retina', 'opa-retina', 'angiografia-retina', 'retinografia-retina')},
   'consultorio-retina': dict(process='retina', nodes=[rnode('Médico atende')], confidence='provável', note=None),
-  'ecobiometria': dict(process='retina', nodes=[rnode('Ecografia')], confidence='provável', note=None),
 }
 CORLINK = {
   'atendimento-cornea': dict(process='exame-de-cornea', nodes=[cnode('Recepção faz a ficha')], confidence='provável', note='“Recepção Córnea” é o tempo da recepção do 1º andar para a córnea, associado à criação da ficha.'),
   'cornea-consulta': dict(process='exame-de-cornea', nodes=[], lane=lane_medico_cor, confidence='raia', note='A planilha mede a consulta da córnea como um bloco; no fluxograma ela corresponde à raia do médico. Associação por raia.'),
 }
-LANE_STEPS = {lane_exames: ['topografia'], lane_medico_g: ['glaucoma-consulta']}
+LANE_STEPS = {lane_exames: ['topografia', 'pentacam'], lane_medico_g: ['glaucoma-consulta']}
 for st in steps:
     sid = st['id']
     st['group'] = 'retina' if sid in RETINA else 'principal'

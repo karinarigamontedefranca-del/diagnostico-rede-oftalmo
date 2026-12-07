@@ -39,3 +39,6 @@ Planilha `Medicoes_Rede_Oftalmo.xlsx` atualizada (1ºandar: 150 linhas). As colu
 
 ## v4.7
 Fluxogramas novos em `source/` (`Glaucoma.bpmn`, `Cornea.bpmn`, `Retina.bpmn`; Teste de lente inalterado): Glaucoma 23 tarefas, Córnea 19, Retina 25 (agora com fluxograma próprio e percurso interativo; decisões “inclusivas” são tratadas como escolha de caminho). Planilha 3: nova etapa Córnea Consulta, OCT da Retina (2º andar), colunas do 1º andar deslocadas (OCT V–X, Paquimetria Y–AA, Campo visual AB–AD, Retinografia AE–AG, Recepção Córnea AH–AJ); tempos digitados como texto (“25:09”) são lidos. As ligações etapa↔tarefa estão em `LINK`/`RETLINK`/`CORLINK` no `build_data.py`.
+
+## v4.8
+Planilha `Medicoes_Rede_Oftalmo.xlsx` (versão de 07/12) aplicada. Mudanças no 2º andar: a aba deixou de ter Ecobiometria; colunas remapeadas (Recepção Retina G–H, OCT J–K, Biometria M–N, OPA P–Q, Angiografia S–T, Retinografia V–W). Totais: OCT (Retina) 103, Retinografia (Retina) 103, Biometria 48, Recepção Retina 36, Angiografia 27, OPA 19, Consultório Retina 9. 1º andar: Córnea Consulta 100, Pentacam 102, Paquimetria 100 (3 valores descartados).
